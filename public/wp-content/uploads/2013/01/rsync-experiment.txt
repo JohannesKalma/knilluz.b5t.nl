@@ -1,0 +1,181 @@
+knilluz@local:~$ rsync -avh backuptest/backuptest1 knilluz@remote/backuptest/backuptest1
+knilluz@remote's password: 
+sending incremental file list
+backuptest1/
+backuptest1/aaa1
+backuptest1/bbb1
+backuptest1/ccc1
+
+sent 228 bytes  received 73 bytes  86.00 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result (double remote dir):
+knilluz@remote:~/backuptest/backuptest1/backuptest1$ ll
+total 8
+drwxrwxr-x 2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 3 knilluz knilluz 4096 Jan  5 14:59 ../
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 aaa1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 bbb1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 ccc1
+
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest2/ knilluz@remote/backuptest/backuptest2
+knilluz@remote's password: 
+sending incremental file list
+./
+aaa2
+bbb2
+ccc2
+
+sent 210 bytes  received 72 bytes  80.57 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result (no dir is created)
+knilluz@remote:~/backuptest/backuptest2$ ll
+total 8
+drwxrwxr-x  2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 10 knilluz knilluz 4096 Jan  5 15:05 ../
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 aaa2
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 bbb2
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 ccc2
+
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest3 knilluz@remote/backuptest/backuptest3/
+knilluz@remote's password: 
+sending incremental file list
+backuptest3/
+backuptest3/aaa3
+backuptest3/bbb3
+backuptest3/ccc3
+
+sent 228 bytes  received 73 bytes  86.00 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result (double remote dir)
+knilluz@remote:~/backuptest/backuptest3/backuptest3$ ll
+total 8
+drwxrwxr-x 2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 3 knilluz knilluz 4096 Jan  5 15:00 ../
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 aaa3
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 bbb3
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 ccc3
+
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest4/ knilluz@remote/backuptest/backuptest4/
+knilluz@remote's password: 
+sending incremental file list
+./
+aaa4
+bbb4
+ccc4
+
+sent 206 bytes  received 72 bytes  61.78 bytes/sec
+total size is 0  speedup is 0.00
+
+result ==> (no double remote dir)
+knilluz@remote:~/backuptest/backuptest4$ ll
+total 8
+drwxrwxr-x  2 knilluz knilluz 4096 Jan  5 14:58 ./
+drwxrwxr-x 12 knilluz knilluz 4096 Jan  5 15:14 ../
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:58 aaa4
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:58 bbb4
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:58 ccc4
+
+
+===========================================================
+
+knilluz@local:~$ 
+
+
+Now backupt to remote when remote dir's don't exist.
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest1 knilluz@remote/backuptest/backuptest5
+knilluz@remote's password: 
+sending incremental file list
+created directory /remote/backuptest/backuptest5
+backuptest1/
+backuptest1/aaa1
+backuptest1/bbb1
+backuptest1/ccc1
+
+sent 228 bytes  received 73 bytes  86.00 bytes/sec
+total size is 0  speedup is 0.00
+
+==> new dir created dir copied (ie 2 dirs created)
+knilluz@remote:~/backuptest/backuptest5/backuptest1$ ll
+total 8
+drwxrwxr-x 2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 3 knilluz knilluz 4096 Jan  5 15:03 ../
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 aaa1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 bbb1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 ccc1
+
+
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest1/ knilluz@remote/backuptest/backuptest6
+knilluz@remote's password: 
+sending incremental file list
+created directory /remote/backuptest/backuptest6
+./
+aaa1
+bbb1
+ccc1
+
+sent 206 bytes  received 72 bytes  61.78 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result: new dir created data copied into it (excl dirname) 
+knilluz@remote:~/backuptest/backuptest6$ ll
+total 8
+drwxrwxr-x  2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 12 knilluz knilluz 4096 Jan  5 15:14 ../
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 aaa1
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 bbb1
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 ccc1
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest1 knilluz@remote/backuptest/backuptest7/
+knilluz@remote's password: 
+sending incremental file list
+created directory /remote/backuptest/backuptest7
+backuptest1/
+backuptest1/aaa1
+backuptest1/bbb1
+backuptest1/ccc1
+
+sent 228 bytes  received 73 bytes  66.89 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result: new dir created and dirname is copied
+knilluz@remote:~/backuptest/backuptest7/backuptest1$ ll
+total 8
+drwxrwxr-x 2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 3 knilluz knilluz 4096 Jan  5 15:05 ../
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 aaa1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 bbb1
+-rw-rw-r-- 1 knilluz knilluz    0 Jan  5 14:57 ccc1
+
+===========================================================
+knilluz@local:~$ rsync -avh backuptest/backuptest1/ knilluz@remote/backuptest/backuptest8/
+knilluz@remote's password: 
+sending incremental file list
+created directory /remote/backuptest/backuptest8
+./
+aaa1
+bbb1
+ccc1
+
+sent 206 bytes  received 72 bytes  79.43 bytes/sec
+total size is 0  speedup is 0.00
+
+==> result: new dir created data copied into it 
+knilluz@remote:~/backuptest/backuptest8$ ll
+total 8
+drwxrwxr-x  2 knilluz knilluz 4096 Jan  5 14:57 ./
+drwxrwxr-x 12 knilluz knilluz 4096 Jan  5 15:14 ../
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 aaa1
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 bbb1
+-rw-rw-r--  1 knilluz knilluz    0 Jan  5 14:57 ccc1
+
+
+
+

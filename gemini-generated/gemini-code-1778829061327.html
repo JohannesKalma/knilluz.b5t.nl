@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knilluz [/tech]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,800;1,300;1,800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #404040;
+            --text-main: #ffffff;
+            --accent: #ffffff;
+            --font-family: 'Open Sans', sans-serif;
+            --container-width: 1000px;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-family);
+            background-color: #ffffff;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        /* --- HEADER & NAVIGATIE --- */
+        .site-header {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            padding: 20px 5% 80px 5%;
+        }
+
+        .top-nav {
+            max-width: var(--container-width);
+            margin: 0 auto 60px auto;
+            display: flex;
+            justify-content: space-between; /* Logo links, Menu rechts */
+            align-items: center;
+        }
+
+        .top-logo {
+            font-size: 1.1rem;
+            font-weight: 800;
+            transition: opacity 0.2s;
+        }
+
+        .top-logo:hover { opacity: 0.8; }
+
+        /* Navigatie Menu */
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            gap: 25px;
+            align-items: center;
+        }
+
+        .nav-item {
+            position: relative;
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        .nav-item > a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- DROPDOWN LOGICA --- */
+        .dropdown-menu {
+            display: none; /* Standaard verborgen */
+            position: absolute;
+            top: 100%;
+            right: 0;
+            background-color: #ffffff;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+            z-index: 10;
+            margin-top: 10px;
+            border-radius: 4px;
+        }
+
+        .dropdown-menu a {
+            color: #333;
+            padding: 12px 16px;
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 400;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #f1f1f1;
+        }
+
+        /* Toon dropdown bij hover */
+        .nav-item:hover .dropdown-menu {
+            display: block;
+        }
+
+        /* Kleine pijl naast dropdown */
+        .nav-item.has-dropdown::after {
+            content: ' ▼';
+            font-size: 0.7rem;
+            vertical-align: middle;
+            opacity: 0.7;
+        }
+
+        /* --- HERO CONTENT (Mixed CSS van vorige stap) --- */
+        .header-content {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        .main-title {
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 0;
+            letter-spacing: -1px;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background-color: #ffffff;
+            margin: 20px 0;
+        }
+
+        .header-subtext {
+            font-weight: 300;
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+        }
+
+        /* Varianten */
+        .site-header.is-home .header-content { text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .site-header.is-article .header-content { text-align: left; }
+        .site-header.is-article .header-subtext { font-style: italic; opacity: 0.9; margin-top: 10px; }
+        .site-header.is-article .divider { display: none; }
+
+        @media (max-width: 600px) {
+            .top-nav { flex-direction: column; gap: 20px; }
+            .nav-links { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header is-article">
+        <nav class="top-nav">
+            <a href="./" class="top-logo">Knilluz [/tech]</a>
+            
+            <ul class="nav-links">
+                <li class="nav-item"><a href="/about">About</a></li>
+                <li class="nav-item"><a href="/contact">Contact</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="#">Others</a>
+                    <div class="dropdown-menu">
+                        <a href="/projects">Projects</a>
+                        <a href="/archive">Archive</a>
+                        <a href="/labs">Labs</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-content">
+            <h1 class="main-title">Correcting wrong aspect ratio....</h1>
+            <div class="divider"></div>
+            <div class="header-subtext">Posted by on 8 January 2016</div>
+        </div>
+    </header>
+
+</body>
+</html>

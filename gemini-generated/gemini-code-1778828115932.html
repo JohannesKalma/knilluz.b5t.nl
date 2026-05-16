@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knilluz [/tech]</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,800;1,300;1,800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-dark: #404040;
+            --text-main: #ffffff;
+            --text-muted: #eeeeee;
+            --font-family: 'Open Sans', sans-serif;
+            /* Container breedte voor artikelen */
+            --container-width: 900px;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-family);
+            background-color: #ffffff;
+            color: #333;
+        }
+
+        /* --- GENERIEKE HEADER BASIS --- */
+        .site-header {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            padding: 20px 5% 80px 5%;
+        }
+
+        .top-nav {
+            max-width: var(--container-width);
+            margin: 0 auto 60px auto;
+        }
+
+        .top-logo {
+            font-size: 1.1rem;
+            font-weight: 800;
+        }
+
+        .header-content {
+            max-width: var(--container-width);
+            margin: 0 auto;
+        }
+
+        /* Responsieve Typografie met clamp(min, preferred, max) */
+        .main-title {
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 0;
+            letter-spacing: -1px;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background-color: #ffffff;
+            margin: 20px 0;
+        }
+
+        .header-subtext {
+            font-weight: 300;
+            font-size: clamp(1.2rem, 4vw, 1.8rem);
+        }
+
+        /* --- VARIANT: FRONT-PAGE (image_58427c) --- */
+        .site-header.is-home .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* --- VARIANT: ARTIKEL (image_5833f2) --- */
+        .site-header.is-article .header-content {
+            text-align: left;
+        }
+
+        .site-header.is-article .header-subtext {
+            font-style: italic;
+            color: var(--text-muted);
+            margin-top: 10px;
+        }
+
+        .site-header.is-article .divider {
+            display: none; /* Geen lijn bij artikelen */
+        }
+
+        /* Content Area */
+        .page-content {
+            max-width: var(--container-width);
+            margin: 40px auto;
+            padding: 0 5%;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header is-article">
+        <div class="top-nav">
+            <div class="top-logo">Knilluz [/tech]</div>
+        </div>
+
+        <div class="header-content">
+            <h1 class="main-title">Correcting wrong aspect ratio....</h1>
+            <div class="divider"></div>
+            <div class="header-subtext">Posted by on 8 January 2016</div>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <p>In de HTML hoef je alleen de class van de <code>&lt;header&gt;</code> te veranderen naar <strong>is-home</strong> voor de gecentreerde look met de witte streep, of <strong>is-article</strong> voor de links uitgelijnde tekst met de cursieve datum.</p>
+    </main>
+
+</body>
+</html>

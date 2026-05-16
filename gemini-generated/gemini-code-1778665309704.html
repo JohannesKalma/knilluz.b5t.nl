@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knilluz [/tech]</title>
+    <!-- Google Fonts: Open Sans met Light (300) en Extra Bold (800) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,800;1,300;1,800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --header-bg: #404040;
+            --main-font: 'Open Sans', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--main-font);
+            background-color: #ffffff;
+        }
+
+        .header-container {
+            background-color: var(--header-bg);
+            color: white;
+            padding: 20px 5% 60px 5%; /* Flexibele padding aan de zijkanten */
+        }
+
+        /* Navigatie linksboven */
+        .top-nav {
+            margin-bottom: 60px;
+        }
+
+        .top-logo {
+            font-size: 1rem;
+            font-weight: 800;
+        }
+
+        /* --- Frontpage Stijl (image_58427c.png) --- */
+        .hero-centered {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* --- Artikel Stijl (image_5833f2.png) --- */
+        .hero-article {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        /* Responsieve Titels */
+        h1 {
+            font-weight: 800;
+            margin: 0;
+            line-height: 1.1;
+            /* Gebruik 'rem' voor makkelijke scaling */
+            font-size: 3.125rem; 
+        }
+
+        .divider {
+            width: 80px;
+            height: 4px;
+            background-color: #ffffff;
+            margin: 15px 0;
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin: 10px 0 0 0;
+        }
+
+        .meta-italic {
+            font-size: 1.4rem;
+            font-style: italic;
+            font-weight: 300;
+            color: #eeeeee;
+        }
+
+        /* --- Media Queries voor Mobiel/Tablet --- */
+        @media (max-width: 768px) {
+            .header-container {
+                padding-bottom: 40px;
+            }
+
+            h1 {
+                /* Kleiner op mobiel zodat het niet afbreekt */
+                font-size: 2.5rem; 
+            }
+
+            .subtitle {
+                font-size: 1.3rem;
+            }
+
+            .meta-italic {
+                font-size: 1.1rem;
+            }
+
+            .top-nav {
+                margin-bottom: 40px;
+            }
+        }
+
+        /* Content styling */
+        .content-area {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 5%;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Voorbeeld: De Artikel Header (image_5833f2.png) -->
+    <header class="header-container">
+        <div class="top-nav">
+            <div class="top-logo">Knilluz [/tech]</div>
+        </div>
+
+        <div class="hero-article">
+            <h1>Correcting wrong aspect ratio....</h1>
+            <div class="meta-italic">Posted by Knilluz on 8 January 2016</div>
+        </div>
+    </header>
+
+    <main class="content-area">
+        <p>Door het gebruik van <strong>Open Sans</strong> oogt de tekst nu exact zoals in je voorbeelden. De koppen schalen automatisch mee als je het venster kleiner maakt.</p>
+    </main>
+
+</body>
+</html>
