@@ -1,0 +1,15 @@
+<%- include('partials/header') %>
+
+        <div class="header-content is-article">
+            <h1 class="main-title"><%- post?.title %></h1>
+            <div class="divider"></div>
+            <div class="header-subtext"><%- post?.description %></div>
+        </div>
+    </header>
+
+    <article class="content">
+        <p><%- post.content %></p>
+        <p class="meta">Written by <%- post.author %> on <%- formatPostDate(post.post_date) %></p>
+    </article>
+
+<%- include('partials/footer') %>

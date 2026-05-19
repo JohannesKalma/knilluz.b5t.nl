@@ -111,10 +111,10 @@
         }
 
         /* Varianten */
-        .site-header.is-home .header-content { text-align: center; display: flex; flex-direction: column; align-items: center; }
-        .site-header.is-article .header-content { text-align: left; }
-        .site-header.is-article .header-subtext { font-style: italic; opacity: 0.9; }
-        .site-header.is-article .divider { display: none; }
+        .header-content.is-home  { text-align: center; display: flex; flex-direction: column; align-items: center; }
+        .header-content.is-article .header-content { text-align: left; }
+        .header-content.is-article .header-subtext { font-style: italic; opacity: 0.9; }
+        .header-content.is-article .divider { display: none; }
 
         /* Mobile Fix */
         @media (max-width: 600px) {
@@ -128,7 +128,7 @@
 </head>
 <body>
 
-    <header class="site-header is-home">
+    <header class="site-header">
         <nav class="top-nav">
             <a href="./" class="top-logo">Knilluz [/tech]</a>
             
@@ -145,7 +145,7 @@
             </ul>
         </nav>
 
-        <div class="header-content">
+        <div class="header-content is-home">
             <h1 class="main-title">Correcting wrong aspect ratio....</h1>
             <div class="divider"></div>
             <div class="header-subtext">Posted by on 8 January 2016</div>

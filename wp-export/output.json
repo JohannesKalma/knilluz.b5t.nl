@@ -1293,12 +1293,10 @@
         "wp:post_password": "",
         "wp:is_sticky": 0,
         "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/01/rsync-experiment.txt",
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_wp_attached_file",
-            "wp:meta_value": "2013/01/rsync-experiment.txt"
-          }
-        ]
+        "wp:postmeta": {
+          "wp:meta_key": "_wp_attached_file",
+          "wp:meta_value": "2013/01/rsync-experiment.txt"
+        }
       },
       {
         "title": "apc_ups",
@@ -1734,13 +1732,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -1776,13 +1772,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -1818,13 +1812,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_old_slug",
@@ -1860,13 +1852,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/video",
-            "@_domain": "category",
-            "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
-          }
-        ],
+        "category": {
+          "#text": "/video",
+          "@_domain": "category",
+          "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -1902,12 +1892,10 @@
         "wp:post_type": "page",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Oracle",
@@ -1933,12 +1921,10 @@
         "wp:post_type": "page",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "linux foar heit en mem",
@@ -1964,19 +1950,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Radio for the kidz (dutch)",
@@ -2002,19 +1984,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "netatalk, avahi, timemachines, apples and linux",
@@ -2040,19 +2018,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "automount",
@@ -2078,19 +2052,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Oracle: move tablespace datafile between filesystems",
@@ -2116,13 +2086,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_oembed_14716d7144223a030ec8ec8ab8ecf113",
@@ -2158,19 +2126,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "nfs setup v3 vs v4",
@@ -2196,19 +2160,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Home",
@@ -2522,19 +2482,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "oracle dispatcher",
@@ -2560,19 +2516,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "yamj",
@@ -2598,19 +2550,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "samba master browser",
@@ -2636,19 +2584,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "linux desktop backup software",
@@ -2674,19 +2618,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "sed",
@@ -2712,19 +2652,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rtorrent",
@@ -2750,19 +2686,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "You can&#039;t repair a corrupted NTFS disk from Linux....",
@@ -2788,19 +2720,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "vulkaan onder de waddenzee",
@@ -2826,19 +2754,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "holiday query",
@@ -2864,19 +2788,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "My linux software top zoveel",
@@ -2902,19 +2822,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "powersaving",
@@ -2940,19 +2856,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "parted",
@@ -2978,19 +2890,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Linux command lines tips and tricks",
@@ -3016,19 +2924,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "powersaving etc",
@@ -3054,19 +2958,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bevindingen bandenpomp....",
@@ -3092,19 +2992,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "shutdown after idle time ubuntu",
@@ -3130,19 +3026,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "plymouth",
@@ -3168,19 +3060,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Teutig blauw kastje",
@@ -3206,19 +3094,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Voor mijn zusje en zwager",
@@ -3244,19 +3128,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "the -i flag",
@@ -3282,19 +3162,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Umask",
@@ -3320,13 +3196,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "Terschelling",
@@ -3352,19 +3226,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "distro&#039;s",
@@ -3390,19 +3260,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "boss talk",
@@ -3428,19 +3294,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "change bootloader",
@@ -3466,19 +3328,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Setting up a webdav server",
@@ -3504,19 +3362,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Epson printers sx235w and sx440w linux drivers",
@@ -3542,19 +3396,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Bash history",
@@ -3580,19 +3430,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "java on my pandaboard (with ubuntu)",
@@ -3618,19 +3464,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "icecast2 setup",
@@ -3656,19 +3498,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "oracle streams",
@@ -3694,19 +3532,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "nmcli",
@@ -3732,19 +3566,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Hsdpa 3g on arm",
@@ -3770,19 +3600,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Just do not start lightdm on Ubuntu",
@@ -3808,19 +3634,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Pandaboard installation steps",
@@ -3846,19 +3668,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "serial fucks on pandaboard",
@@ -3884,19 +3702,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "egalax touch",
@@ -3922,13 +3736,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -3980,19 +3792,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Ubuntu take it as it is",
@@ -4018,13 +3826,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "Joe not vi (moved)",
@@ -4050,13 +3856,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_old_slug",
@@ -4139,13 +3943,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -4181,13 +3983,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/video",
-            "@_domain": "category",
-            "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
-          }
-        ],
+        "category": {
+          "#text": "/video",
+          "@_domain": "category",
+          "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -4223,19 +4023,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "wifi setup commandline",
@@ -4261,19 +4057,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Raspberry into wifi host.....",
@@ -4299,19 +4091,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "write about rsync",
@@ -4337,19 +4125,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rasberry pi lego case",
@@ -4375,19 +4159,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Services to check",
@@ -4413,19 +4193,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "broken raid-1 disk",
@@ -4451,19 +4227,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Grub repair",
@@ -4489,19 +4261,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "reboot linux after kernel panic",
@@ -4527,19 +4295,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "cool raspberry thing case",
@@ -4565,19 +4329,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "",
@@ -4603,19 +4363,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Install Ubuntu 12.10 on panda....",
@@ -4641,19 +4397,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rxtx alternatives",
@@ -4679,19 +4431,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Wifi (rt5370) works again - by accident",
@@ -4717,19 +4465,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "",
@@ -4755,13 +4499,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "nieuw uitprobeer projectje",
@@ -4787,19 +4529,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Ubuntu Server 10.04",
@@ -4872,13 +4610,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -4914,13 +4650,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -4956,13 +4690,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/video",
-            "@_domain": "category",
-            "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
-          }
-        ],
+        "category": {
+          "#text": "/video",
+          "@_domain": "category",
+          "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -4998,13 +4730,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5040,13 +4770,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5082,13 +4810,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5124,13 +4850,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_old_slug",
@@ -5166,13 +4890,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5208,13 +4930,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5250,13 +4970,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5339,13 +5057,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/video",
-            "@_domain": "category",
-            "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
-          }
-        ],
+        "category": {
+          "#text": "/video",
+          "@_domain": "category",
+          "@_nicename": "create-edit-do-something-with-video-as-long-as-it-it-with-linux"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5381,13 +5097,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5583,13 +5297,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/tech",
-            "@_domain": "category",
-            "@_nicename": "uncategorized"
-          }
-        ],
+        "category": {
+          "#text": "/tech",
+          "@_domain": "category",
+          "@_nicename": "uncategorized"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5859,13 +5571,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/tech",
-            "@_domain": "category",
-            "@_nicename": "uncategorized"
-          }
-        ],
+        "category": {
+          "#text": "/tech",
+          "@_domain": "category",
+          "@_nicename": "uncategorized"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -5984,13 +5694,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6313,13 +6021,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6454,13 +6160,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6496,13 +6200,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6585,13 +6287,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6739,13 +6439,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/tech",
-            "@_domain": "category",
-            "@_nicename": "uncategorized"
-          }
-        ],
+        "category": {
+          "#text": "/tech",
+          "@_domain": "category",
+          "@_nicename": "uncategorized"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -6781,13 +6479,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7076,13 +6772,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7118,13 +6812,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7160,13 +6852,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7202,13 +6892,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7244,13 +6932,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/tech",
-            "@_domain": "category",
-            "@_nicename": "uncategorized"
-          }
-        ],
+        "category": {
+          "#text": "/tech",
+          "@_domain": "category",
+          "@_nicename": "uncategorized"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7520,13 +7206,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7562,13 +7246,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_old_slug",
@@ -7604,13 +7286,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7906,13 +7586,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7948,13 +7626,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -7990,13 +7666,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8032,13 +7706,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8074,13 +7746,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_oembed_9acffcc5ffbb68fbfd22bde7c87fff8c",
@@ -8156,13 +7826,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8198,13 +7866,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "jasper reports, java openjdk en de slechte match",
@@ -8230,13 +7896,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8324,13 +7988,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "google translate en curl",
@@ -8356,13 +8018,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8398,13 +8058,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8440,13 +8098,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8482,13 +8138,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8524,13 +8178,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8566,19 +8218,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "raid discussie",
@@ -8604,13 +8252,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "Nieuwe Nas (part 2) installatie.",
@@ -8636,13 +8282,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8678,13 +8322,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8720,13 +8362,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8762,13 +8402,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -8804,19 +8442,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Oracle how to generate an md5sum hash of a string",
@@ -8854,12 +8488,10 @@
             "@_nicename": "uncategorized"
           }
         ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Formatting to_char(date)",
@@ -8897,12 +8529,10 @@
             "@_nicename": "uncategorized"
           }
         ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "check md5sum Ubuntu cd",
@@ -8928,19 +8558,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Burn iso to cd",
@@ -8966,19 +8592,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "mod_rewrite mod_alias reading order",
@@ -9004,19 +8626,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Tracing Planes above the Netherlands",
@@ -9042,19 +8660,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Extremely dangerous Ubuntu bug :-)",
@@ -9080,19 +8694,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Bullying colleagues.... with regular expressions",
@@ -9118,19 +8728,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "set up lm-sensors on my nas",
@@ -9156,19 +8762,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bash: read file line by line",
@@ -9194,19 +8796,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "echo removes double spaces",
@@ -9232,19 +8830,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bash script parameters",
@@ -9270,19 +8864,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "identities",
@@ -9308,19 +8898,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "scp file with spaces in the filename",
@@ -9346,19 +8932,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Exact timing",
@@ -9384,19 +8966,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "apt-get state of packages",
@@ -9422,19 +9000,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Format an external usb disk with only a commandline (linux)",
@@ -9460,19 +9034,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rtorrent, could not open file message",
@@ -9498,19 +9068,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "fotoalbums maken (geschikt voor linux)",
@@ -9536,19 +9102,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "format harddisk with parted",
@@ -9574,19 +9136,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "fail2ban",
@@ -9612,13 +9170,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -9706,13 +9262,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "selecteer random files from a directory for moving",
@@ -9738,19 +9292,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "TCP: Treason uncloaked!",
@@ -9776,19 +9326,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "DBMS_METADATA.GET_DDL",
@@ -9814,19 +9360,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "virtualisation",
@@ -9852,13 +9394,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "remove security ........",
@@ -9884,19 +9424,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "find files by age",
@@ -9922,19 +9458,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "disable powerbutton (on running ubuntu-machine)",
@@ -9960,19 +9492,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "eGalax touch drivers",
@@ -9998,13 +9526,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -10072,19 +9598,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "find strings in files",
@@ -10110,19 +9632,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "moron",
@@ -10148,19 +9666,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "3g always on without keyring-password-nagging",
@@ -10186,19 +9700,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Create hd image with dd",
@@ -10224,19 +9734,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rdp and vnc and firewall",
@@ -10262,19 +9768,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "search directory name",
@@ -10300,19 +9802,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Simpel firewall by iptables",
@@ -10338,19 +9836,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Analyse my telphone bills (in pdf)",
@@ -10376,19 +9870,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "qr voor oarsnet.nl",
@@ -10414,19 +9904,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Weatherlinks",
@@ -10452,19 +9938,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Everything about apt-get",
@@ -10490,19 +9972,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rsyslogd was HUPed",
@@ -10528,19 +10006,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bash special parameters, $?",
@@ -10566,19 +10040,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "stdin stdout stderr",
@@ -10604,19 +10074,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "ignore-case flags in shell commands",
@@ -10642,19 +10108,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "tee",
@@ -10680,19 +10142,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "show file types",
@@ -10718,19 +10176,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "cut sort uniq",
@@ -10756,19 +10210,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "sed and repeating occurences",
@@ -10794,19 +10244,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "batch resize images",
@@ -10832,19 +10278,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "sql runscript",
@@ -10870,19 +10312,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Android 4.0 ICS software upgrade for GALAXY Note [..] will follow soon.",
@@ -10908,19 +10346,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "extract file-extensions",
@@ -10946,19 +10380,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "mysqlimport",
@@ -10984,19 +10414,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Dat dus",
@@ -11022,19 +10448,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "mysql duplicate table definition",
@@ -11060,19 +10482,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "wtf script",
@@ -11098,19 +10516,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "setup a wordpress site",
@@ -11136,19 +10550,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "ntp deamon setup",
@@ -11174,19 +10584,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "What processes are running on my server: ps aux",
@@ -11212,19 +10618,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "get my actisense ngt-1 to work......",
@@ -11250,19 +10652,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "copy random images",
@@ -11288,19 +10686,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Make my pandaboard an wifi accesspoint",
@@ -11326,19 +10720,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "installing the pcan drivers for linux",
@@ -11364,19 +10754,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "convert audiofile to mp3 with ffmpeg",
@@ -11402,19 +10788,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "playing time of all my mp3&#039;s",
@@ -11440,19 +10822,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Mount samba share",
@@ -11478,19 +10856,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Just some command line you should better not use",
@@ -11516,19 +10890,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "too lazy",
@@ -11554,19 +10924,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "scan an image from the commandline (epson Stylus sx440w)",
@@ -11592,19 +10958,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Ifrename or udev rules",
@@ -11630,13 +10992,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "/var/lib/preinstalled-pool on fresh ubuntu install",
@@ -11662,19 +11022,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "gammu",
@@ -11700,19 +11056,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Pandaboard boot messages (from serial console [minicom])",
@@ -11738,19 +11090,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "fuck 12d1:1446, or how usb-modswitch helped to get the Huawei E1820 to live.",
@@ -11776,19 +11124,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Solution: broken raid1, first check the sata cables.",
@@ -11814,19 +11158,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "aaaaaah my ssh got spoofed ...... or what!!!",
@@ -11852,19 +11192,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "dist-upgrade",
@@ -11890,19 +11226,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "For the java guys",
@@ -11928,19 +11260,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "modem",
@@ -11966,19 +11294,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "pi vanavond...........",
@@ -12004,19 +11328,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "How to get rid of the login messages in Ubuntu....",
@@ -12042,19 +11362,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Nice little game",
@@ -12080,19 +11396,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "packages marked as rc (dpkg -l)",
@@ -12118,19 +11430,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Very first thing after fresh debian/ubuntu install: VIM",
@@ -12156,19 +11464,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Just some statistics",
@@ -12194,19 +11498,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Fail2ban banned way to happy.....",
@@ -12232,19 +11532,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "shutdown te server after 704 days and 6 and an half hours.",
@@ -12270,19 +11566,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Semantics vs. Presentation in HTML",
@@ -12308,19 +11600,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "rsync",
@@ -12346,19 +11634,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "wordpress and the javascripts",
@@ -12384,19 +11668,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/home/knilluz",
-            "@_domain": "category",
-            "@_nicename": "toughts"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/home/knilluz",
+          "@_domain": "category",
+          "@_nicename": "toughts"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Turn raspberry pi quickly in an accesspoint",
@@ -12422,19 +11702,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Search for installable versions of a package (apt-get)",
@@ -12460,19 +11736,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "got the hsdpa dongel to work....",
@@ -12498,19 +11770,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "pandaboard: wifi accesspoint, alcatel hsdpa / sms",
@@ -12536,19 +11804,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "read data from hyt 271 (c code)",
@@ -12574,19 +11838,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "sending mail from the command line with heirlooms xmail.......",
@@ -12612,19 +11872,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "new raspberry pi setup",
@@ -12650,19 +11906,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "apcupsd",
@@ -12688,19 +11940,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Mount noatime or relatime",
@@ -12726,13 +11974,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        }
       },
       {
         "title": "raspbian stripping",
@@ -12758,19 +12004,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "nfs mount point directory mess",
@@ -12796,19 +12038,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "writing a lcd display program in c",
@@ -12834,19 +12072,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "where to find c headers",
@@ -12872,19 +12106,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "undress raspbian",
@@ -12910,19 +12140,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "move directories",
@@ -12948,19 +12174,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "timezones",
@@ -12986,19 +12208,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bulk update with exception handling",
@@ -13024,19 +12242,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "json kladblok",
@@ -13062,13 +12276,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_oembed_60bcbf132ecf91b5797ca665ff18f8a1",
@@ -13156,19 +12368,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "chrooted sftp",
@@ -13194,19 +12402,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Some Oracle session information",
@@ -13232,19 +12436,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "explode comma separated string in pl/sql",
@@ -13270,19 +12470,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "oracle xml quicky",
@@ -13308,19 +12504,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "plug my alcatel 3g modem in an usb3 port....",
@@ -13346,19 +12538,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "when others",
@@ -13384,19 +12572,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "ref cursor column names",
@@ -13422,19 +12606,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "printer onderzoekje voor mn vriendinnetje",
@@ -13460,13 +12640,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -13502,19 +12680,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Cleaning up, found some more &#039;exiting&#039; code",
@@ -13540,19 +12714,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "cleaning up, weeknumber in php...",
@@ -13578,19 +12748,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "change default text editor in Ubuntu",
@@ -13616,19 +12782,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "How to exit some bulk collect loop",
@@ -13654,19 +12816,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "ufw",
@@ -13692,19 +12850,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Just ....",
@@ -13730,19 +12884,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "minimalize raspian",
@@ -13768,19 +12918,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "What&#039;s that script doing",
@@ -13806,19 +12952,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Search for oracle objects in unix scripts with specific name.",
@@ -13844,19 +12986,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "listagg and the 4000 character limit",
@@ -13882,19 +13020,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "view showing full table hierarchy (level) in current schema.",
@@ -13920,19 +13054,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "yes i know",
@@ -13958,19 +13088,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "digital sinage raspberry pi",
@@ -13996,13 +13122,11 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
         "wp:postmeta": [
           {
             "wp:meta_key": "_edit_last",
@@ -14182,19 +13306,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "spinner fa-spin to fa-pulse",
@@ -14220,19 +13340,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Dropbox alternative",
@@ -14258,19 +13374,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "Correcting wrong aspect ratio....",
@@ -14296,19 +13408,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "ORA-06533: Subscript beyond count",
@@ -14334,19 +13442,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/oracle",
-            "@_domain": "category",
-            "@_nicename": "oracle-technobabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/oracle",
+          "@_domain": "category",
+          "@_nicename": "oracle-technobabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       },
       {
         "title": "bunch of jpg&#039;s into animation movie",
@@ -14372,19 +13476,15 @@
         "wp:post_type": "post",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "category": [
-          {
-            "#text": "/linux",
-            "@_domain": "category",
-            "@_nicename": "linuxbabble"
-          }
-        ],
-        "wp:postmeta": [
-          {
-            "wp:meta_key": "_edit_last",
-            "wp:meta_value": 2
-          }
-        ]
+        "category": {
+          "#text": "/linux",
+          "@_domain": "category",
+          "@_nicename": "linuxbabble"
+        },
+        "wp:postmeta": {
+          "wp:meta_key": "_edit_last",
+          "wp:meta_value": 2
+        }
       }
     ]
   },

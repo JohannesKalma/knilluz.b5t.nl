@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+
+        <div class="header-content is-home">
+            <h1 class="main-title"><%= posts?.title %></h1>
+            <div class="divider"></div>
+            <div class="header-subtext"><%= posts?.description %></div>
+        </div>
+    </header>
+    <div class="content">
+        <% if (posts?.item.length > 0) { %>
+        <% posts?.item.forEach(post => { %>
+            <p><a href="./<%= post.post_id %>"><%- post.title %></a> by <%- post.author %> on <%= formatPostDate(post.post_date) %></p>
+        <% }); %>
+    <% } else { %>
+        <p>No posts available right now.</p>
+    <% } %>
+    </div
+<%- include('partials/footer') %>
