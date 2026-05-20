@@ -17,6 +17,9 @@ const __dirname = path.dirname(__filename);
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 
+// Serve static files from the 'public' directory
+app.use(express.static(path.join(__dirname, 'public'), { index: false }));
+
 // MIDDLEWARE: HTTP Request Logger
 app.use(morgan('dev'));
 
@@ -74,51 +77,52 @@ const frontpageData = async () => {
 };
 
 app.get('/', async (req, res) => {
+    //console.log("Received request for front page");
     const posts = await frontpageData();
     res.render('index', { posts });
 });
 
 function wpAutop(text) {
-  if (!text) return '';
+    if (!text) return '';
 
-  // 1. Clean up the trailing non-breaking space WordPress loves to leave behind
-  let cleaned = text.replace(/&nbsp;\s*$/, '').trim();
+    // 1. Clean up the trailing non-breaking space WordPress loves to leave behind
+    let cleaned = text.replace(/&nbsp;\s*$/, '').trim();
 
-  // 2. Temporarily protect block elements like <pre>...</pre> so regex doesn't touch them
-  const blocks = [];
-  cleaned = cleaned.replace(/<pre[^>]*>([\s\S]*?)<\/pre>/gi, (match) => {
-    blocks.push(match);
-    return `___BLOCK_PLACEHOLDER_${blocks.length - 1}___`;
-  });
+    // 2. Temporarily protect block elements like <pre>...</pre> so regex doesn't touch them
+    const blocks = [];
+    cleaned = cleaned.replace(/<pre[^>]*>([\s\S]*?)<\/pre>/gi, (match) => {
+        blocks.push(match);
+        return `___BLOCK_PLACEHOLDER_${blocks.length - 1}___`;
+    });
 
-  // 3. Split the remaining text into paragraphs using double newlines
-  const paragraphs = cleaned.split(/\n{2,}/);
+    // 3. Split the remaining text into paragraphs using double newlines
+    const paragraphs = cleaned.split(/\n{2,}/);
 
-  // 4. Process each paragraph chunk
-  let htmlParagraphs = paragraphs.map(para => {
-    para = para.trim();
-    if (!para) return '';
+    // 4. Process each paragraph chunk
+    let htmlParagraphs = paragraphs.map(para => {
+        para = para.trim();
+        if (!para) return '';
 
-    // If it's just our placeholder block, return it raw without <p> tags
-    if (para.startsWith('___BLOCK_PLACEHOLDER_')) {
-      return para;
-    }
+        // If it's just our placeholder block, return it raw without <p> tags
+        if (para.startsWith('___BLOCK_PLACEHOLDER_')) {
+            return para;
+        }
 
-    // Replace any remaining single newlines inside normal text with <br />
-    para = para.replace(/\n/g, '<br />\n');
+        // Replace any remaining single newlines inside normal text with <br />
+        para = para.replace(/\n/g, '<br />\n');
 
-    return `<p>${para}</p>`;
-  });
+        return `<p>${para}</p>`;
+    });
 
-  // 5. Join paragraphs back together
-  let finalHTML = htmlParagraphs.filter(Boolean).join('\n');
+    // 5. Join paragraphs back together
+    let finalHTML = htmlParagraphs.filter(Boolean).join('\n');
 
-  // 6. Restore the original <pre> blocks back into their placeholders
-  blocks.forEach((block, index) => {
-    finalHTML = finalHTML.replace(`___BLOCK_PLACEHOLDER_${index}___`, block);
-  });
+    // 6. Restore the original <pre> blocks back into their placeholders
+    blocks.forEach((block, index) => {
+        finalHTML = finalHTML.replace(`___BLOCK_PLACEHOLDER_${index}___`, block);
+    });
 
-  return finalHTML;
+    return finalHTML;
 }
 
 
@@ -147,7 +151,6 @@ const singlePostData = async (postId) => {
             throw createError(404, `Post with ID ${postId} not found.`);
         }
 
-        console.log(post);
         return {
             title: post.title,
             content: wpFixedContent(post['content:encoded']) || 'No content available',
@@ -162,8 +165,8 @@ const singlePostData = async (postId) => {
 
 app.get('/:post_id', async (req, res, next) => {
     try {
-    const post = await singlePostData(parseInt(req.params.post_id));
-    res.render('post', { post });
+        const post = await singlePostData(parseInt(req.params.post_id));
+        res.render('post', { post });
     } catch (error) {
         next(error); // Pass the error to the global error handler
     }
@@ -189,9 +192,9 @@ app.use((err, req, res, next) => {
     if (statusCode === 404) {
         res.render('404', { url: req.originalUrl, message: err.message });
     } else {
-        res.render('500', { 
+        res.render('500', {
             message: err.message || "An internal server error occurred.",
-            error: app.get('env') === 'development' ? err : {} 
+            error: app.get('env') === 'development' ? err : {}
         });
     }
 });
@@ -212,7 +215,7 @@ app.locals.formatPostDate = (dateString) => {
     }
 
     const dateObj = new Date(dateString.replace(' ', 'T'));
-    
+
     const formatter = new Intl.DateTimeFormat('en-GB', {
         day: 'numeric',
         month: 'long',
@@ -221,10 +224,10 @@ app.locals.formatPostDate = (dateString) => {
         minute: '2-digit',
         hour12: false
     });
-    
+
     const parts = formatter.formatToParts(dateObj);
     const hash = Object.fromEntries(parts.map(p => [p.type, p.value]));
-    
+
     return `${hash.day} ${hash.month} ${hash.year} at ${hash.hour}:${hash.minute}`;
 };
 
