@@ -204,7 +204,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/07/testdinges.txt",
+        "wp:attachment_url": "./wp-content/uploads/2010/07/testdinges.txt",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -240,7 +240,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/09/test.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2010/09/test.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -276,7 +276,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/09/collage_20510.png",
+        "wp:attachment_url": "./wp-content/uploads/2010/09/collage_20510.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -312,7 +312,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/09/collage_20510.jpeg",
+        "wp:attachment_url": "./wp-content/uploads/2010/09/collage_20510.jpeg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -348,7 +348,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/09/DVDAuthorWizard-Builder.txt",
+        "wp:attachment_url": "./wp-content/uploads/2010/09/DVDAuthorWizard-Builder.txt",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -384,7 +384,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/10/sintel_poster-300x239.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2010/10/sintel_poster-300x239.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -420,7 +420,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/10/Book.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2010/10/Book.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -456,7 +456,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2010/10/Book.png",
+        "wp:attachment_url": "./wp-content/uploads/2010/10/Book.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -492,7 +492,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -528,7 +528,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/03/asus_P7P55D-E.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/03/asus_P7P55D-E.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -564,7 +564,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/03/WhatIsQimo.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/03/WhatIsQimo.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -600,7 +600,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/03/partitioning_nas_01.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/03/partitioning_nas_01.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -640,7 +640,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1125.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/04/heit_en_mem_1125.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -676,7 +676,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1135_cropped.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/04/heit_en_mem_1135_cropped.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -712,7 +712,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1139_cropped.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/04/heit_en_mem_1139_cropped.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -748,7 +748,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1148.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/04/heit_en_mem_1148.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -784,7 +784,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1152.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/04/heit_en_mem_1152.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -820,7 +820,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/05/lm-sensors-ga-d525tud.txt",
+        "wp:attachment_url": "./wp-content/uploads/2011/05/lm-sensors-ga-d525tud.txt",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -856,7 +856,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/05/param.sh.tar.gz",
+        "wp:attachment_url": "./wp-content/uploads/2011/05/param.sh.tar.gz",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -892,7 +892,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/06/hoe_heb_ik_dat_zo_voorelkaar_gekregen.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/06/hoe_heb_ik_dat_zo_voorelkaar_gekregen.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -928,7 +928,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/11/3g-ubuntu-stop-nagging.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/11/3g-ubuntu-stop-nagging.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -964,7 +964,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/12/wrt54gl___001.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/12/wrt54gl___001.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1004,7 +1004,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/12/windhoos_opdrachtprompt.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2011/12/windhoos_opdrachtprompt.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1040,7 +1040,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2011/12/qr_oarsnet_nl.png",
+        "wp:attachment_url": "./wp-content/uploads/2011/12/qr_oarsnet_nl.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1076,7 +1076,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/09/PCAN-USB.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2012/09/PCAN-USB.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1112,7 +1112,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1148,7 +1148,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/10/crashed_raid1_syslog.txt",
+        "wp:attachment_url": "./wp-content/uploads/2012/10/crashed_raid1_syslog.txt",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1184,7 +1184,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma.png",
+        "wp:attachment_url": "./wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1220,7 +1220,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/10/eGTouch_v2.5.2107.L-ma.tar.gz",
+        "wp:attachment_url": "./wp-content/uploads/2012/10/eGTouch_v2.5.2107.L-ma.tar.gz",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1256,7 +1256,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2012/12/template-html.zip",
+        "wp:attachment_url": "./wp-content/uploads/2012/12/template-html.zip",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attachment_metadata",
@@ -1292,7 +1292,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/01/rsync-experiment.txt",
+        "wp:attachment_url": "./wp-content/uploads/2013/01/rsync-experiment.txt",
         "wp:postmeta": {
           "wp:meta_key": "_wp_attached_file",
           "wp:meta_value": "2013/01/rsync-experiment.txt"
@@ -1322,7 +1322,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/05/apc_ups.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2013/05/apc_ups.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1358,7 +1358,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/05/apc_web.png",
+        "wp:attachment_url": "./wp-content/uploads/2013/05/apc_web.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1394,7 +1394,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1434,7 +1434,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2013/12/pifacecadonpi.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2013/12/pifacecadonpi.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1452,7 +1452,7 @@
         "pubDate": "Thu, 02 Apr 2015 11:03:17 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2015/04/nl_SL-C1860FW-SEE_003_Left-30-Angle_gray.jpg",
+          "#text": "./wp-content/uploads/2015/04/nl_SL-C1860FW-SEE_003_Left-30-Angle_gray.jpg",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -1470,7 +1470,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2015/04/nl_SL-C1860FW-SEE_003_Left-30-Angle_gray.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2015/04/nl_SL-C1860FW-SEE_003_Left-30-Angle_gray.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1488,7 +1488,7 @@
         "pubDate": "Fri, 03 Apr 2015 06:29:06 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2015/04/330395.jpg",
+          "#text": "./wp-content/uploads/2015/04/330395.jpg",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -1506,7 +1506,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2015/04/330395.jpg",
+        "wp:attachment_url": "./wp-content/uploads/2015/04/330395.jpg",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1524,7 +1524,7 @@
         "pubDate": "Mon, 21 Sep 2015 17:51:43 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2015/09/Screenshot-from-2015-09-21-195048.png",
+          "#text": "./wp-content/uploads/2015/09/Screenshot-from-2015-09-21-195048.png",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -1542,7 +1542,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2015/09/Screenshot-from-2015-09-21-195048.png",
+        "wp:attachment_url": "./wp-content/uploads/2015/09/Screenshot-from-2015-09-21-195048.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1560,7 +1560,7 @@
         "pubDate": "Sun, 25 Oct 2015 19:10:30 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-url.png",
+          "#text": "./wp-content/uploads/2015/10/owncloud-url.png",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -1578,7 +1578,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-url.png",
+        "wp:attachment_url": "./wp-content/uploads/2015/10/owncloud-url.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -1596,7 +1596,7 @@
         "pubDate": "Sun, 25 Oct 2015 19:18:55 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-setup2.png",
+          "#text": "./wp-content/uploads/2015/10/owncloud-setup2.png",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -1614,7 +1614,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-setup2.png",
+        "wp:attachment_url": "./wp-content/uploads/2015/10/owncloud-setup2.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -2428,7 +2428,7 @@
         "pubDate": "Fri, 08 Jan 2016 20:55:00 +0000",
         "dc:creator": "Knilluz",
         "guid": {
-          "#text": "http://knilluz.buurnet.nl/wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png",
+          "#text": "./wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png",
           "@_isPermaLink": "false"
         },
         "description": "",
@@ -2446,7 +2446,7 @@
         "wp:post_type": "attachment",
         "wp:post_password": "",
         "wp:is_sticky": 0,
-        "wp:attachment_url": "http://knilluz.buurnet.nl/wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png",
+        "wp:attachment_url": "./wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png",
         "wp:postmeta": [
           {
             "wp:meta_key": "_wp_attached_file",
@@ -3080,7 +3080,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "[caption id=\"attachment_965\" align=\"alignnone\" width=\"300\" caption=\"teutig blauw kastje (tbk) het teutige blauwe kastje\"]<img class=\"size-medium wp-image-965\" title=\"teutig blauw kastje\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/12/wrt54gl___001-300x276.jpg\" alt=\"teutig blauw kastje\" width=\"300\" height=\"276\" />[/caption]",
+        "content:encoded": "[caption id=\"attachment_965\" align=\"alignnone\" width=\"300\" caption=\"teutig blauw kastje (tbk) het teutige blauwe kastje\"]<img class=\"size-medium wp-image-965\" title=\"teutig blauw kastje\" src=\"./wp-content/uploads/2011/12/wrt54gl___001-300x276.jpg\" alt=\"teutig blauw kastje\" width=\"300\" height=\"276\" />[/caption]",
         "excerpt:encoded": "",
         "wp:post_id": 962,
         "wp:post_date": "2011-12-01 10:43:10",
@@ -3114,7 +3114,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Technobabbel over roger zijn (apple geformateerde) externe harde schijf:\n<a title=\"http://en.wikipedia.org/wiki/HFS_Plus\" href=\"http://en.wikipedia.org/wiki/HFS_Plus\" target=\"_blank\">http://en.wikipedia.org/wiki/HFS_Plus</a>\n\nVoor de computer van Ingrid:\n\nStart de opdrachtprompt:\n\n<img class=\"alignnone size-medium wp-image-970\" title=\"windhoos_opdrachtprompt\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/12/windhoos_opdrachtprompt-300x136.jpg\" alt=\"\" width=\"300\" height=\"136\" />\n\nen tik dan in:\n<blockquote>\n<pre>ipconfig /release</pre>\n</blockquote>\nen daarna\n<blockquote>\n<pre>ipconfig /renew</pre>\n</blockquote>\n&nbsp;\n\n&nbsp;",
+        "content:encoded": "Technobabbel over roger zijn (apple geformateerde) externe harde schijf:\n<a title=\"http://en.wikipedia.org/wiki/HFS_Plus\" href=\"http://en.wikipedia.org/wiki/HFS_Plus\" target=\"_blank\">http://en.wikipedia.org/wiki/HFS_Plus</a>\n\nVoor de computer van Ingrid:\n\nStart de opdrachtprompt:\n\n<img class=\"alignnone size-medium wp-image-970\" title=\"windhoos_opdrachtprompt\" src=\"./wp-content/uploads/2011/12/windhoos_opdrachtprompt-300x136.jpg\" alt=\"\" width=\"300\" height=\"136\" />\n\nen tik dan in:\n<blockquote>\n<pre>ipconfig /release</pre>\n</blockquote>\nen daarna\n<blockquote>\n<pre>ipconfig /renew</pre>\n</blockquote>\n&nbsp;\n\n&nbsp;",
         "excerpt:encoded": "",
         "wp:post_id": 964,
         "wp:post_date": "2011-12-05 09:56:05",
@@ -4009,7 +4009,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<strong>eGalax touch:</strong>\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma.png\"><img class=\"alignnone size-medium wp-image-1385\" title=\"eGalax_touch_site_v2.5.2107.L-ma\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma-293x300.png\" alt=\"\" width=\"293\" height=\"300\" /></a><a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/10/eGTouch_v2.5.2107.L-ma.tar.gz\">eGTouch_v2.5.2107.L-ma.tar</a>\n\n&nbsp;\n\n<strong>Alternatieven voor panda</strong>\n\n<a href=\"http://raspberrypi.stackexchange.com/questions/1976/alternatives-to-raspberry-pi\">http://raspberrypi.stackexchange.com/questions/1976/alternatives-to-raspberry-pi</a>\n\n&nbsp;",
+        "content:encoded": "<strong>eGalax touch:</strong>\n\n<a href=\"./wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma.png\"><img class=\"alignnone size-medium wp-image-1385\" title=\"eGalax_touch_site_v2.5.2107.L-ma\" src=\"./wp-content/uploads/2012/10/eGalax_touch_site_v2.5.2107.L-ma-293x300.png\" alt=\"\" width=\"293\" height=\"300\" /></a><a href=\"./wp-content/uploads/2012/10/eGTouch_v2.5.2107.L-ma.tar.gz\">eGTouch_v2.5.2107.L-ma.tar</a>\n\n&nbsp;\n\n<strong>Alternatieven voor panda</strong>\n\n<a href=\"http://raspberrypi.stackexchange.com/questions/1976/alternatives-to-raspberry-pi\">http://raspberrypi.stackexchange.com/questions/1976/alternatives-to-raspberry-pi</a>\n\n&nbsp;",
         "excerpt:encoded": "",
         "wp:post_id": 1376,
         "wp:post_date": "2012-10-26 13:21:12",
@@ -4485,7 +4485,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/wpid-20130504_104357.jpg\"><img title=\"\" class=\"alignnone size-full\" alt=\"image\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/wpid-20130504_104357.jpg\" /></a>",
+        "content:encoded": "<a href=\"./wp-content/uploads/2013/05/wpid-20130504_104357.jpg\"><img title=\"\" class=\"alignnone size-full\" alt=\"image\" src=\"./wp-content/uploads/2013/05/wpid-20130504_104357.jpg\" /></a>",
         "excerpt:encoded": "",
         "wp:post_id": 1666,
         "wp:post_date": "2013-05-04 09:45:23",
@@ -8124,7 +8124,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Ik heb een laptop van 4 jaar oud en een desktop van meer dan 7 jaar oud en een heel nieuwe HD videocamera. De eerste 2 apparaten matchen niet met het laatst gekochte. Toegeven ik kan met een usb kabeltje de bestanden er afhalen, maar dan 'iets' doen met die bestanden is er niet bij, zonder dat het heel erg hakkelend wordt afgespeeld. Ik ga dus een nieuwe computer maken. En zal dus op zoek moeten naar een nieuw moederbord, een stapeltje geheugen, een videokaart, een stuk of 3 harde schijven, een dvd brander en een kast.\n\n<strong>Moederbord.</strong>\n\nTot nu toe heb ik altijd dingen gekocht van Asus. Helemaal prima. Maar een collega van me was ook op zoek en hij was bezig met een gigabyte moederbordje. Oh ja belangrijk van het moederbord is dat ik ook mijn oude dv camera met firewire kan aansluiten.\n\nVoorlopig 2 keuzes (met een lichte voorkeur voor de Gigabyte):\n<table border=\"0\">\n<tbody>\n<tr>\n<td></td>\n<td colspan=\"2\">Gigabyte <a title=\"http://tweakers.net/pricewatch/247824/gigabyte-ga-p55a-ud4.html\" href=\"http://tweakers.net/pricewatch/247824/gigabyte-ga-p55a-ud4.html\" target=\"_blank\">GA-P55A-UD4</a></td>\n<td colspan=\"2\">Asus <a title=\"http://tweakers.net/pricewatch/248674/asus-p7p55d-e.html\" href=\"http://tweakers.net/pricewatch/248674/asus-p7p55d-e.html\" target=\"_blank\">P7P55D-E</a></td>\n</tr>\n<tr>\n<td></td>\n<td>int</td>\n<td>back</td>\n<td>int</td>\n<td>back</td>\n</tr>\n<tr>\n<td>usb 2 poorten intern</td>\n<td>4 int 8 back</td>\n<td>8</td>\n<td>6</td>\n<td>6</td>\n</tr>\n<tr>\n<td>usb 3 poorten</td>\n<td>NEC 2 poorten back</td>\n<td>2</td>\n<td>NEC 2 poorten back</td>\n<td>2</td>\n</tr>\n<tr>\n<td>1394 chip</td>\n<td>T.I. TSB43AB23 chip</td>\n<td></td>\n<td>VIA® 6308P controller</td>\n<td></td>\n</tr>\n<tr>\n<td>1394</td>\n<td>1</td>\n<td>2</td>\n<td>1</td>\n<td>1</td>\n</tr>\n<tr>\n<td valign=\"top\">storage</td>\n<td><strong>Chipset:</strong>\n6 x SATA 3Gb/s connectors (SATA2_0, SATA2_1, SATA2_2, SATA2_3, SATA2_4, SATA2_5) supporting up to 6 SATA 3Gb/s devices\nSupport for SATA RAID 0, RAID 1, RAID 5, and RAID 10\n<strong>Marvell 9128 chip:</strong>\n2 x SATA 6Gb/s connectors (GSATA3_6, GSATA3_7) supporting up to 2 SATA 6Gb/s devices\nSupport for SATA RAID 0 and RAID 1\n<span style=\"font-size: xx-small;\"> * SATA3 RAID 0 4x and SATA3 2x performance are maximum theoretical values. Actual performance may vary by system configuration.\n* SATA3 SSDs are not recommended for use in RAID 0 mode on Marvell SE9128 ports.</span>\n<strong>JMB362 SATA2 chip:</strong>\n2 x eSATA 3Gb/s connectors on the back panel supporting up to 2 SATA  3Gb/s devices\nSupport for SATA RAID 0, RAID 1, and JBOD\n<strong>iTE IT8213 chip:</strong>\n1 x IDE connector supporting ATA-133/100/66/33 and up to 2 IDE devices\n<strong>iTE IT8720 chip:</strong>\n1 x floppy disk drive connector supporting up to 1 floppy disk drive</td>\n<td></td>\n<td valign=\"top\"><strong>Intel® P55 Express Chipset built-in</strong>\n6 xSATA  3.0  Gb/s ports\nIntel Matrix Storage Technology  Support RAID  0,1,5,10\n<strong>JMicron® JMB363 PATA and SATA controller</strong>\n1 xUltraDMA  133/100/66 for up to 2 PATA devices\n1 xExternal SATA  3Gb/s port\n1 xSATA  3Gb/s port (black)\n<strong>Marvell® SATA 6Gb/s controller: </strong>\n- 2 x SATA 6.0 Gb/s ports (gray)</td>\n<td></td>\n</tr>\n<tr>\n<td>geluid</td>\n<td>Realtek ALC889</td>\n<td></td>\n<td>VIA® VT1828S</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\nAansluitingen\n\nAsus moederbord:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/asus_P7P55D-E.jpg\"><img class=\"alignnone size-medium wp-image-571\" title=\"asus_P7P55D-E\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/asus_P7P55D-E-300x87.jpg\" alt=\"\" width=\"300\" height=\"87\" /></a>\n\nGigabyte moederbord:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4.jpg\"><img class=\"alignnone size-medium wp-image-570\" title=\"gigabyte_GA-P55A-UD4\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4-300x81.jpg\" alt=\"\" width=\"300\" height=\"81\" /></a>\n\n<strong>Geheugen</strong>\n\nOmdat ik in eerste instantie voor een 32-bits OS ga (opensuse 11.4). Is 4 gig genoeg.\n\nWel een beetje snel bij het moederbord horend geheugen. 1066 / 1333 ?????????\n\n<strong>Harde Schijven</strong>\n\nBeetje snelle. Wa's het beste raid 1, 5? Of niet raid maar JOBD. Of gewoon 1 schijfje.\n\nOh ja 1,5 gig lijkt me eerst wel genoeg. Enne uiteraard:\n\n1 OS schijf en een apparte /home schijf.\n\n<strong>Videokaart</strong>\n\nNvidia / Ati of Intel. Ik zie ze liggen voor prijzen van 3 tientjes tot 700 euro pffff. Ergens daar tussenin moet toch iets goeds te vinden zijn. Waarbij het bedrag liefst aan de kant van die paar tientjes ligt. Tjong 700 euro. Om met Sjef van Oekel te spreken 'Waar heb dat nou voor nodig, dat heeft totaal geen zin '.\n\n<strong>Dvd-brander</strong>\n\nGewoon een uit het schap. Die er nog ligt.\n\n<strong>Kast</strong>\n\nOok zoiets.",
+        "content:encoded": "Ik heb een laptop van 4 jaar oud en een desktop van meer dan 7 jaar oud en een heel nieuwe HD videocamera. De eerste 2 apparaten matchen niet met het laatst gekochte. Toegeven ik kan met een usb kabeltje de bestanden er afhalen, maar dan 'iets' doen met die bestanden is er niet bij, zonder dat het heel erg hakkelend wordt afgespeeld. Ik ga dus een nieuwe computer maken. En zal dus op zoek moeten naar een nieuw moederbord, een stapeltje geheugen, een videokaart, een stuk of 3 harde schijven, een dvd brander en een kast.\n\n<strong>Moederbord.</strong>\n\nTot nu toe heb ik altijd dingen gekocht van Asus. Helemaal prima. Maar een collega van me was ook op zoek en hij was bezig met een gigabyte moederbordje. Oh ja belangrijk van het moederbord is dat ik ook mijn oude dv camera met firewire kan aansluiten.\n\nVoorlopig 2 keuzes (met een lichte voorkeur voor de Gigabyte):\n<table border=\"0\">\n<tbody>\n<tr>\n<td></td>\n<td colspan=\"2\">Gigabyte <a title=\"http://tweakers.net/pricewatch/247824/gigabyte-ga-p55a-ud4.html\" href=\"http://tweakers.net/pricewatch/247824/gigabyte-ga-p55a-ud4.html\" target=\"_blank\">GA-P55A-UD4</a></td>\n<td colspan=\"2\">Asus <a title=\"http://tweakers.net/pricewatch/248674/asus-p7p55d-e.html\" href=\"http://tweakers.net/pricewatch/248674/asus-p7p55d-e.html\" target=\"_blank\">P7P55D-E</a></td>\n</tr>\n<tr>\n<td></td>\n<td>int</td>\n<td>back</td>\n<td>int</td>\n<td>back</td>\n</tr>\n<tr>\n<td>usb 2 poorten intern</td>\n<td>4 int 8 back</td>\n<td>8</td>\n<td>6</td>\n<td>6</td>\n</tr>\n<tr>\n<td>usb 3 poorten</td>\n<td>NEC 2 poorten back</td>\n<td>2</td>\n<td>NEC 2 poorten back</td>\n<td>2</td>\n</tr>\n<tr>\n<td>1394 chip</td>\n<td>T.I. TSB43AB23 chip</td>\n<td></td>\n<td>VIA® 6308P controller</td>\n<td></td>\n</tr>\n<tr>\n<td>1394</td>\n<td>1</td>\n<td>2</td>\n<td>1</td>\n<td>1</td>\n</tr>\n<tr>\n<td valign=\"top\">storage</td>\n<td><strong>Chipset:</strong>\n6 x SATA 3Gb/s connectors (SATA2_0, SATA2_1, SATA2_2, SATA2_3, SATA2_4, SATA2_5) supporting up to 6 SATA 3Gb/s devices\nSupport for SATA RAID 0, RAID 1, RAID 5, and RAID 10\n<strong>Marvell 9128 chip:</strong>\n2 x SATA 6Gb/s connectors (GSATA3_6, GSATA3_7) supporting up to 2 SATA 6Gb/s devices\nSupport for SATA RAID 0 and RAID 1\n<span style=\"font-size: xx-small;\"> * SATA3 RAID 0 4x and SATA3 2x performance are maximum theoretical values. Actual performance may vary by system configuration.\n* SATA3 SSDs are not recommended for use in RAID 0 mode on Marvell SE9128 ports.</span>\n<strong>JMB362 SATA2 chip:</strong>\n2 x eSATA 3Gb/s connectors on the back panel supporting up to 2 SATA  3Gb/s devices\nSupport for SATA RAID 0, RAID 1, and JBOD\n<strong>iTE IT8213 chip:</strong>\n1 x IDE connector supporting ATA-133/100/66/33 and up to 2 IDE devices\n<strong>iTE IT8720 chip:</strong>\n1 x floppy disk drive connector supporting up to 1 floppy disk drive</td>\n<td></td>\n<td valign=\"top\"><strong>Intel® P55 Express Chipset built-in</strong>\n6 xSATA  3.0  Gb/s ports\nIntel Matrix Storage Technology  Support RAID  0,1,5,10\n<strong>JMicron® JMB363 PATA and SATA controller</strong>\n1 xUltraDMA  133/100/66 for up to 2 PATA devices\n1 xExternal SATA  3Gb/s port\n1 xSATA  3Gb/s port (black)\n<strong>Marvell® SATA 6Gb/s controller: </strong>\n- 2 x SATA 6.0 Gb/s ports (gray)</td>\n<td></td>\n</tr>\n<tr>\n<td>geluid</td>\n<td>Realtek ALC889</td>\n<td></td>\n<td>VIA® VT1828S</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n</tbody>\n</table>\nAansluitingen\n\nAsus moederbord:\n\n<a href=\"./wp-content/uploads/2011/03/asus_P7P55D-E.jpg\"><img class=\"alignnone size-medium wp-image-571\" title=\"asus_P7P55D-E\" src=\"./wp-content/uploads/2011/03/asus_P7P55D-E-300x87.jpg\" alt=\"\" width=\"300\" height=\"87\" /></a>\n\nGigabyte moederbord:\n\n<a href=\"./wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4.jpg\"><img class=\"alignnone size-medium wp-image-570\" title=\"gigabyte_GA-P55A-UD4\" src=\"./wp-content/uploads/2011/03/gigabyte_GA-P55A-UD4-300x81.jpg\" alt=\"\" width=\"300\" height=\"81\" /></a>\n\n<strong>Geheugen</strong>\n\nOmdat ik in eerste instantie voor een 32-bits OS ga (opensuse 11.4). Is 4 gig genoeg.\n\nWel een beetje snel bij het moederbord horend geheugen. 1066 / 1333 ?????????\n\n<strong>Harde Schijven</strong>\n\nBeetje snelle. Wa's het beste raid 1, 5? Of niet raid maar JOBD. Of gewoon 1 schijfje.\n\nOh ja 1,5 gig lijkt me eerst wel genoeg. Enne uiteraard:\n\n1 OS schijf en een apparte /home schijf.\n\n<strong>Videokaart</strong>\n\nNvidia / Ati of Intel. Ik zie ze liggen voor prijzen van 3 tientjes tot 700 euro pffff. Ergens daar tussenin moet toch iets goeds te vinden zijn. Waarbij het bedrag liefst aan de kant van die paar tientjes ligt. Tjong 700 euro. Om met Sjef van Oekel te spreken 'Waar heb dat nou voor nodig, dat heeft totaal geen zin '.\n\n<strong>Dvd-brander</strong>\n\nGewoon een uit het schap. Die er nog ligt.\n\n<strong>Kast</strong>\n\nOok zoiets.",
         "excerpt:encoded": "",
         "wp:post_id": 540,
         "wp:post_date": "2011-03-06 18:58:13",
@@ -8204,7 +8204,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Ik moet eraan geloven. Gister kreeg ik een oude laptop van  mijn zus in handen gedrukt met de vraag of ik hier iets voor de kinderen op kan installeren zodat ze wat spelletjes kunnen doen. Ik ga me in deze analyse daarom verdiepen in Linux for Kids.\n<p style=\"text-align: left;\"><span style=\"font-weight: bold;\">De basis - Qimo</span></p>\n<p style=\"text-align: left;\">Gisteravond Qimo geinstalleerd. De laatste versie is gebaseerd op ubuntu 10.04 en installeert dus makkelijk. Na de installatie krijg je een simpele desktop met onderin een aantal opstarticonen en bovenin de taskbar. <a href=\"http://www.qimo4kids.com/post/Qimo-20-is-now-available!.aspx\"><img class=\"size-full wp-image-582 aligncenter\" title=\"Qimo\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/WhatIsQimo.jpg\" alt=\"\" width=\"300\" height=\"226\" /></a></p>\n<span style=\"font-weight: bold;\">Geinstalleerde software</span>\ntuxpaint\ngcompris\n\n<strong>Verder nog installeren</strong>\n\nFlash\n\nktuberling (uit kde edu) of zoals hanna zegt poppetje tekenen.\n\nlas vandaag iets over sqeakland.\n\n<span style=\"font-weight: bold;\">bronnen / recenties</span>",
+        "content:encoded": "Ik moet eraan geloven. Gister kreeg ik een oude laptop van  mijn zus in handen gedrukt met de vraag of ik hier iets voor de kinderen op kan installeren zodat ze wat spelletjes kunnen doen. Ik ga me in deze analyse daarom verdiepen in Linux for Kids.\n<p style=\"text-align: left;\"><span style=\"font-weight: bold;\">De basis - Qimo</span></p>\n<p style=\"text-align: left;\">Gisteravond Qimo geinstalleerd. De laatste versie is gebaseerd op ubuntu 10.04 en installeert dus makkelijk. Na de installatie krijg je een simpele desktop met onderin een aantal opstarticonen en bovenin de taskbar. <a href=\"http://www.qimo4kids.com/post/Qimo-20-is-now-available!.aspx\"><img class=\"size-full wp-image-582 aligncenter\" title=\"Qimo\" src=\"./wp-content/uploads/2011/03/WhatIsQimo.jpg\" alt=\"\" width=\"300\" height=\"226\" /></a></p>\n<span style=\"font-weight: bold;\">Geinstalleerde software</span>\ntuxpaint\ngcompris\n\n<strong>Verder nog installeren</strong>\n\nFlash\n\nktuberling (uit kde edu) of zoals hanna zegt poppetje tekenen.\n\nlas vandaag iets over sqeakland.\n\n<span style=\"font-weight: bold;\">bronnen / recenties</span>",
         "excerpt:encoded": "",
         "wp:post_id": 577,
         "wp:post_date": "2011-03-14 17:45:31",
@@ -8268,7 +8268,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Na het avondje hardware knutselen is het tijd om te gaan installeren. Ik ga gewoon blind installeren met de basis Ubuntu 10.10 serveredition.\n\nMja wat moet ik zeggen. Iso gedownload. Met unetbootin op een usbstik gebrand. Usb in de nas. Opstarten (bios aanpassen dat opstart vanaf usb). En gaan. Ik ga hier niet het Ubuntu server installatie proces beschrijven, want dat ik nogal saai. Behalve......\n\nBij het partitioneren moet even stil worden gestaan. Omdat ik gekozen heb voor software raid en niet voor de ingebouwde raid controller van het moederbord. Moet even extra aandacht aan het partitioneren worden geschonken. Ik heb voor de volgende indeling gekozen:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/partitioning_nas_01.jpg\"><img class=\"alignnone size-full wp-image-604\" title=\"Nas partitioning\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/03/partitioning_nas_01.jpg\" alt=\"Nas partitioning\" width=\"640\" height=\"471\" /></a>\n\nVoor de rest heb ik alleen gekozen voor openssh en samba. Vanuit die situatie kan ik dan de machine verder gaan inrichten.\n\nOmdat bij ons thuis de fixed ipadresuitdeling vanaf de router wordt geregeld, kan worden volstaan met dhcp.",
+        "content:encoded": "Na het avondje hardware knutselen is het tijd om te gaan installeren. Ik ga gewoon blind installeren met de basis Ubuntu 10.10 serveredition.\n\nMja wat moet ik zeggen. Iso gedownload. Met unetbootin op een usbstik gebrand. Usb in de nas. Opstarten (bios aanpassen dat opstart vanaf usb). En gaan. Ik ga hier niet het Ubuntu server installatie proces beschrijven, want dat ik nogal saai. Behalve......\n\nBij het partitioneren moet even stil worden gestaan. Omdat ik gekozen heb voor software raid en niet voor de ingebouwde raid controller van het moederbord. Moet even extra aandacht aan het partitioneren worden geschonken. Ik heb voor de volgende indeling gekozen:\n\n<a href=\"./wp-content/uploads/2011/03/partitioning_nas_01.jpg\"><img class=\"alignnone size-full wp-image-604\" title=\"Nas partitioning\" src=\"./wp-content/uploads/2011/03/partitioning_nas_01.jpg\" alt=\"Nas partitioning\" width=\"640\" height=\"471\" /></a>\n\nVoor de rest heb ik alleen gekozen voor openssh en samba. Vanuit die situatie kan ik dan de machine verder gaan inrichten.\n\nOmdat bij ons thuis de fixed ipadresuitdeling vanaf de router wordt geregeld, kan worden volstaan met dhcp.",
         "excerpt:encoded": "",
         "wp:post_id": 607,
         "wp:post_date": "2011-03-23 13:40:32",
@@ -8646,7 +8646,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "My parents went for a trip to Indonesia. A nice site has been created: geluidsnet.nl where planes can be spotted above Netherlands.\n\nTheir plane took off around 11:20 .\n\n[caption id=\"attachment_664\" align=\"alignnone\" width=\"300\" caption=\"11:25 North of Amsterdam\"]<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1125.jpg\"><img class=\"size-medium wp-image-664\" title=\"heit_en_mem_1125\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1125-300x175.jpg\" alt=\"\" width=\"300\" height=\"175\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_666\" align=\"alignnone\" width=\"300\" caption=\"11:35 Above Almere\"]<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1135_cropped.jpg\"><img class=\"size-medium wp-image-666\" title=\"heit_en_mem_1135_cropped\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1135_cropped-300x165.jpg\" alt=\"\" width=\"300\" height=\"165\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_667\" align=\"alignnone\" width=\"300\" caption=\"11:39 Above the Veluwe\"]<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1139_cropped.jpg\"><img class=\"size-medium wp-image-667\" title=\"heit_en_mem_1139_cropped\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1139_cropped-300x193.jpg\" alt=\"\" width=\"300\" height=\"193\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_668\" align=\"alignnone\" width=\"300\" caption=\"11:48 Somewhere above Germany\"]<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1148.jpg\"><img class=\"size-medium wp-image-668\" title=\"heit_en_mem_1148\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1148-300x249.jpg\" alt=\"\" width=\"300\" height=\"249\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_669\" align=\"alignnone\" width=\"300\" caption=\"11:52 Somewhere further above Germany, just before the radar couldn&#39;t spot their plane anylonger\"]<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1152.jpg\"><img class=\"size-medium wp-image-669\" title=\"heit_en_mem_1152\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/04/heit_en_mem_1152-300x249.jpg\" alt=\"\" width=\"300\" height=\"249\" /></a>[/caption]\n\n&nbsp;",
+        "content:encoded": "My parents went for a trip to Indonesia. A nice site has been created: geluidsnet.nl where planes can be spotted above Netherlands.\n\nTheir plane took off around 11:20 .\n\n[caption id=\"attachment_664\" align=\"alignnone\" width=\"300\" caption=\"11:25 North of Amsterdam\"]<a href=\"./wp-content/uploads/2011/04/heit_en_mem_1125.jpg\"><img class=\"size-medium wp-image-664\" title=\"heit_en_mem_1125\" src=\"./wp-content/uploads/2011/04/heit_en_mem_1125-300x175.jpg\" alt=\"\" width=\"300\" height=\"175\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_666\" align=\"alignnone\" width=\"300\" caption=\"11:35 Above Almere\"]<a href=\"./wp-content/uploads/2011/04/heit_en_mem_1135_cropped.jpg\"><img class=\"size-medium wp-image-666\" title=\"heit_en_mem_1135_cropped\" src=\"./wp-content/uploads/2011/04/heit_en_mem_1135_cropped-300x165.jpg\" alt=\"\" width=\"300\" height=\"165\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_667\" align=\"alignnone\" width=\"300\" caption=\"11:39 Above the Veluwe\"]<a href=\"./wp-content/uploads/2011/04/heit_en_mem_1139_cropped.jpg\"><img class=\"size-medium wp-image-667\" title=\"heit_en_mem_1139_cropped\" src=\"./wp-content/uploads/2011/04/heit_en_mem_1139_cropped-300x193.jpg\" alt=\"\" width=\"300\" height=\"193\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_668\" align=\"alignnone\" width=\"300\" caption=\"11:48 Somewhere above Germany\"]<a href=\"./wp-content/uploads/2011/04/heit_en_mem_1148.jpg\"><img class=\"size-medium wp-image-668\" title=\"heit_en_mem_1148\" src=\"./wp-content/uploads/2011/04/heit_en_mem_1148-300x249.jpg\" alt=\"\" width=\"300\" height=\"249\" /></a>[/caption]\n\n&nbsp;\n\n[caption id=\"attachment_669\" align=\"alignnone\" width=\"300\" caption=\"11:52 Somewhere further above Germany, just before the radar couldn&#39;t spot their plane anylonger\"]<a href=\"./wp-content/uploads/2011/04/heit_en_mem_1152.jpg\"><img class=\"size-medium wp-image-669\" title=\"heit_en_mem_1152\" src=\"./wp-content/uploads/2011/04/heit_en_mem_1152-300x249.jpg\" alt=\"\" width=\"300\" height=\"249\" /></a>[/caption]\n\n&nbsp;",
         "excerpt:encoded": "",
         "wp:post_id": 657,
         "wp:post_date": "2011-04-21 10:57:39",
@@ -8748,7 +8748,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "A few weeks ago I build 2 nasses (see previous posts). No it's time to do some tweaking and do some info-gathering from these machines. In this case. How are the fans, cpu's etc doing. ie lm-sensors.\n\nInstalling lm-sensors is straight-forward: sudo apt-get install lm-sensors.\n\nInitial setup is also straight-forward, just run sudo sensors-detect:\n\nSummary of the output:\n<blockquote>\n<pre>Intel Atom thermal sensor...                                Success!\n(driver `coretemp')\n\nTrying family `ITE'...                                      Yes\nFound `ITE IT8720F Super IO Sensors'                        Success!\n(address 0x290, driver `it87')\n\nNow follows a summary of the probes I have just done.\nJust press ENTER to continue:\n\nDriver `it87':\n* ISA bus, address 0x290\nChip `ITE IT8720F Super IO Sensors' (confidence: 9)\n\nDriver `coretemp':\n* Chip `Intel Atom thermal sensor' (confidence: 9)\n\nTo load everything that is needed, add this to /etc/modules:\n#----cut here----\n# Chip drivers\ncoretemp\nit87\n#----cut here----\nIf you have some drivers built into your kernel, the list above will\ncontain too many modules. Skip the appropriate ones!\n\nDo you want to add these lines automatically to /etc/modules? (yes/NO)</pre>\n</blockquote>\nNow everything is setup. With the command sensors cpu and fan info will be shown. For my ga-d525tud mainboard some values are utter crap. So I found somewhere on the internet an updated configfile for my mainboard (<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/05/lm-sensors-ga-d525tud.txt\">lm-sensors-ga-d525tud</a>). Copy this file to /etc/sensors.d. Now only usefull parameters are shown. In my case:\n<blockquote><pre>admin@n-am:˜$ sensors\ncoretemp-isa-0000\nAdapter: ISA adapter\nCore 0:       +9.0°C  (crit = +100.0°C)\n\ncoretemp-isa-0001\nAdapter: ISA adapter\nERROR: Can't get value of subfeature temp1_input: Can't read\nCore 1:       +0.0°C  (crit = +100.0°C)\n\nit8720-isa-0290\nAdapter: ISA adapter\nVcore:       +1.10 V  (min =  +0.00 V, max =  +4.08 V)\nVddr:        +1.50 V  (min =  +0.00 V, max =  +4.08 V)\n+5V:         +5.08 V  (min =  +0.00 V, max =  +6.16 V)\n+12V:       +12.06 V  (min =  +0.00 V, max = +16.02 V)\n+5Vsb:       +5.18 V  (min =  +0.00 V, max =  +6.92 V)\nCPU Fan:    4655 RPM  (min =    0 RPM)\nSys Fan:       0 RPM  (min =    0 RPM)\nCPU Temp:    +42.0°C  (low  = +127.0°C, high = +127.0°C)  sensor = thermal diode</pre></blockquote>\nNOTE: while writing this on my macbook, I discovered the tilde sign (˜) is missing from an mac keypad. Luckily google was again my friend: The ˜ will show up with key combination ALT-n.",
+        "content:encoded": "A few weeks ago I build 2 nasses (see previous posts). No it's time to do some tweaking and do some info-gathering from these machines. In this case. How are the fans, cpu's etc doing. ie lm-sensors.\n\nInstalling lm-sensors is straight-forward: sudo apt-get install lm-sensors.\n\nInitial setup is also straight-forward, just run sudo sensors-detect:\n\nSummary of the output:\n<blockquote>\n<pre>Intel Atom thermal sensor...                                Success!\n(driver `coretemp')\n\nTrying family `ITE'...                                      Yes\nFound `ITE IT8720F Super IO Sensors'                        Success!\n(address 0x290, driver `it87')\n\nNow follows a summary of the probes I have just done.\nJust press ENTER to continue:\n\nDriver `it87':\n* ISA bus, address 0x290\nChip `ITE IT8720F Super IO Sensors' (confidence: 9)\n\nDriver `coretemp':\n* Chip `Intel Atom thermal sensor' (confidence: 9)\n\nTo load everything that is needed, add this to /etc/modules:\n#----cut here----\n# Chip drivers\ncoretemp\nit87\n#----cut here----\nIf you have some drivers built into your kernel, the list above will\ncontain too many modules. Skip the appropriate ones!\n\nDo you want to add these lines automatically to /etc/modules? (yes/NO)</pre>\n</blockquote>\nNow everything is setup. With the command sensors cpu and fan info will be shown. For my ga-d525tud mainboard some values are utter crap. So I found somewhere on the internet an updated configfile for my mainboard (<a href=\"./wp-content/uploads/2011/05/lm-sensors-ga-d525tud.txt\">lm-sensors-ga-d525tud</a>). Copy this file to /etc/sensors.d. Now only usefull parameters are shown. In my case:\n<blockquote><pre>admin@n-am:˜$ sensors\ncoretemp-isa-0000\nAdapter: ISA adapter\nCore 0:       +9.0°C  (crit = +100.0°C)\n\ncoretemp-isa-0001\nAdapter: ISA adapter\nERROR: Can't get value of subfeature temp1_input: Can't read\nCore 1:       +0.0°C  (crit = +100.0°C)\n\nit8720-isa-0290\nAdapter: ISA adapter\nVcore:       +1.10 V  (min =  +0.00 V, max =  +4.08 V)\nVddr:        +1.50 V  (min =  +0.00 V, max =  +4.08 V)\n+5V:         +5.08 V  (min =  +0.00 V, max =  +6.16 V)\n+12V:       +12.06 V  (min =  +0.00 V, max = +16.02 V)\n+5Vsb:       +5.18 V  (min =  +0.00 V, max =  +6.92 V)\nCPU Fan:    4655 RPM  (min =    0 RPM)\nSys Fan:       0 RPM  (min =    0 RPM)\nCPU Temp:    +42.0°C  (low  = +127.0°C, high = +127.0°C)  sensor = thermal diode</pre></blockquote>\nNOTE: while writing this on my macbook, I discovered the tilde sign (˜) is missing from an mac keypad. Luckily google was again my friend: The ˜ will show up with key combination ALT-n.",
         "excerpt:encoded": "",
         "wp:post_id": 685,
         "wp:post_date": "2011-05-04 21:19:07",
@@ -8850,7 +8850,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "When running a bash script a list of arguments can be typed after the command. When a script is invoked the arguments will be assigned to positional parameters. Besides these positional parameters there exist special parameters. I created a script (<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/05/param.sh.tar.gz\">param.sh</a>) which demo's all kind of parameters.\n\nknilluz@serv:~&gt; ./param.sh a b c d\n\n<em>expand to the name of the shell script:</em>\n$0: ./param.sh\n\n<em>expand the first parameter</em>\n$1: a\n\n<em>expand the second parameter</em>\n$2: b\n\n<em>expand the third parameter</em>\n$3: c\n\n<em>expand all positional parameters (starting from 1)</em>\n$@: a b c d\n\n<em>when $@ occurs within double quotes (\"$@\"), the expansion is treated as a collection of individual quoted strings.</em>\n\"$@\": a b c d\n\n<em>loop through this \"$@\" collection</em>\na\nb\nc\nd\n\n<em>expand all positional parameters (starting from 1). (same as $@)</em>\n$*: a b c d\n\n<em>when $* occurs within double quotes (\"$*\"), the expansion is treated as a single word.</em>\n\"$*\": a b c d\n\n<em>loop through this \"$*\" string</em>\na b c d\n\n<em>expand to the number of positional parameters (arguments) on the command line</em>\n$#: 4\n\n<em>expand to the process ID of the most recently executed background program</em>\n$!:\n\n<em>expand to the process ID (PID) of the shell</em>\n$$: 9190\n\n<em>expand to the exit status code of the most recently executed foreground program</em>\n$?: 0",
+        "content:encoded": "When running a bash script a list of arguments can be typed after the command. When a script is invoked the arguments will be assigned to positional parameters. Besides these positional parameters there exist special parameters. I created a script (<a href=\"./wp-content/uploads/2011/05/param.sh.tar.gz\">param.sh</a>) which demo's all kind of parameters.\n\nknilluz@serv:~&gt; ./param.sh a b c d\n\n<em>expand to the name of the shell script:</em>\n$0: ./param.sh\n\n<em>expand the first parameter</em>\n$1: a\n\n<em>expand the second parameter</em>\n$2: b\n\n<em>expand the third parameter</em>\n$3: c\n\n<em>expand all positional parameters (starting from 1)</em>\n$@: a b c d\n\n<em>when $@ occurs within double quotes (\"$@\"), the expansion is treated as a collection of individual quoted strings.</em>\n\"$@\": a b c d\n\n<em>loop through this \"$@\" collection</em>\na\nb\nc\nd\n\n<em>expand all positional parameters (starting from 1). (same as $@)</em>\n$*: a b c d\n\n<em>when $* occurs within double quotes (\"$*\"), the expansion is treated as a single word.</em>\n\"$*\": a b c d\n\n<em>loop through this \"$*\" string</em>\na b c d\n\n<em>expand to the number of positional parameters (arguments) on the command line</em>\n$#: 4\n\n<em>expand to the process ID of the most recently executed background program</em>\n$!:\n\n<em>expand to the process ID (PID) of the shell</em>\n$$: 9190\n\n<em>expand to the exit status code of the most recently executed foreground program</em>\n$?: 0",
         "excerpt:encoded": "",
         "wp:post_id": 742,
         "wp:post_date": "2011-05-09 21:39:26",
@@ -8952,7 +8952,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "How did i manage this to happen. 1234,56 seconds :-)\n\n<img class=\"alignnone size-full wp-image-797\" title=\"hoe_heb_ik_dat_zo_voorelkaar_gekregen\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/06/hoe_heb_ik_dat_zo_voorelkaar_gekregen.jpg\" alt=\"\" width=\"307\" height=\"107\" />\n\nRan an complex query. Logged it with some client_information.\n\nThis is a cropped screendump from the sessionbrowser screen in Toad.",
+        "content:encoded": "How did i manage this to happen. 1234,56 seconds :-)\n\n<img class=\"alignnone size-full wp-image-797\" title=\"hoe_heb_ik_dat_zo_voorelkaar_gekregen\" src=\"./wp-content/uploads/2011/06/hoe_heb_ik_dat_zo_voorelkaar_gekregen.jpg\" alt=\"\" width=\"307\" height=\"107\" />\n\nRan an complex query. Logged it with some client_information.\n\nThis is a cropped screendump from the sessionbrowser screen in Toad.",
         "excerpt:encoded": "",
         "wp:post_id": 792,
         "wp:post_date": "2011-06-07 08:51:37",
@@ -9686,7 +9686,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Ok. Now this machine needs to be  online over 3g whenever turned on. But Ubuntu has a very annoying habbit of asking for a keyring password. Very unworkable for an unmanaged machine in the field.\n\nI found the solution for this problem <a title=\"http://superuser.com/questions/43132/why-do-i-need-to-enter-a-password-for-the-default-keyring-to-unlock\" href=\"http://superuser.com/questions/43132/why-do-i-need-to-enter-a-password-for-the-default-keyring-to-unlock\" target=\"_blank\">on this site</a>\n\n1) Right click your wireless (Network Manager) icon in the tray and click Edit Connections.\n\n2) Click the Wireless tab, highlight your wireless connection, then click Edit.\n\n3) At the bottom there is a checkbox called \"Available to all users\".\n\n4) Also check the \"Connect automatically\". Now click Apply to save your change.\n\nIt will ask for your password because it is a system-wide change, but that's it! You, or anyone else you make an account for can now log on and get the wireless connection without anyone having access to your (unencrypted) passwords.\n\nVisually: just follow the red arrows.\n\n<img class=\"alignnone size-full wp-image-939\" title=\"3g-ubuntu-stop-nagging\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/11/3g-ubuntu-stop-nagging.jpg\" alt=\"\" width=\"300\" height=\"386\" />\n\nps. for my provider (yes telecom) I had to enter a different apn frase advancedinternet instead of internet to get a fixed ipadress.",
+        "content:encoded": "Ok. Now this machine needs to be  online over 3g whenever turned on. But Ubuntu has a very annoying habbit of asking for a keyring password. Very unworkable for an unmanaged machine in the field.\n\nI found the solution for this problem <a title=\"http://superuser.com/questions/43132/why-do-i-need-to-enter-a-password-for-the-default-keyring-to-unlock\" href=\"http://superuser.com/questions/43132/why-do-i-need-to-enter-a-password-for-the-default-keyring-to-unlock\" target=\"_blank\">on this site</a>\n\n1) Right click your wireless (Network Manager) icon in the tray and click Edit Connections.\n\n2) Click the Wireless tab, highlight your wireless connection, then click Edit.\n\n3) At the bottom there is a checkbox called \"Available to all users\".\n\n4) Also check the \"Connect automatically\". Now click Apply to save your change.\n\nIt will ask for your password because it is a system-wide change, but that's it! You, or anyone else you make an account for can now log on and get the wireless connection without anyone having access to your (unencrypted) passwords.\n\nVisually: just follow the red arrows.\n\n<img class=\"alignnone size-full wp-image-939\" title=\"3g-ubuntu-stop-nagging\" src=\"./wp-content/uploads/2011/11/3g-ubuntu-stop-nagging.jpg\" alt=\"\" width=\"300\" height=\"386\" />\n\nps. for my provider (yes telecom) I had to enter a different apn frase advancedinternet instead of internet to get a fixed ipadress.",
         "excerpt:encoded": "",
         "wp:post_id": 933,
         "wp:post_date": "2011-11-22 21:33:28",
@@ -9890,7 +9890,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/12/qr_oarsnet_nl.png\"><img class=\"alignnone size-medium wp-image-980\" title=\"qr_oarsnet_nl\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2011/12/qr_oarsnet_nl-300x300.png\" alt=\"\" width=\"300\" height=\"300\" /></a>",
+        "content:encoded": "<a href=\"./wp-content/uploads/2011/12/qr_oarsnet_nl.png\"><img class=\"alignnone size-medium wp-image-980\" title=\"qr_oarsnet_nl\" src=\"./wp-content/uploads/2011/12/qr_oarsnet_nl-300x300.png\" alt=\"\" width=\"300\" height=\"300\" /></a>",
         "excerpt:encoded": "",
         "wp:post_id": 981,
         "wp:post_date": "2011-12-14 21:36:00",
@@ -10638,7 +10638,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Ok next project. Got this thing thing. An usb-cord on one end a round plug on the other end, and a red transparant thing in the middle:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB.jpg\"><img class=\"alignnone size-medium wp-image-1220\" title=\"ACTISENSE-Network-Adapter-Actisense-NGT-1-USB\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB-300x222.jpg\" alt=\"\" width=\"300\" height=\"222\" /></a>\n\nPlugged the thing in my computer it started to flash red. But for the rest NOTHING, just some notification in dmesg that something was plugged in in a usb-port.\n\nLong search, short answer: 'do something with ftdi_sio drivers' :\n<pre>sudo modprobe ftdi_sio vendor=0x0403 product=0xd9aa</pre>\nThis device is always connected, so no udev rules. But to be effective at boot time I added a line to /ect/modules:\n<pre>echo ftdi_sio &gt;&gt; /etc/modules</pre>\nand created a file /etc/modprobe.d/actisense.conf:\n<pre>echo options ftdi_sio vendor=0x0403 product=0xd9aa &gt;&gt; /etc/modprobe.d/actisense.conf</pre>\nNow a device /dev/ttyUSB0 is created. When the ntg-1 is plugged in. Owner is root and belonging to group dialout.\n\nSo I had to add myself to this dialout group (don't forget the -a):\n<pre>sudo usermod -aG dialout knilluz</pre>\nTesting can be done with packetlogger downloaded from <a title=\"http://www.keversoft.com/Keversoft/Packetlogger.html\" href=\"http://www.keversoft.com/Keversoft/Packetlogger.html\" target=\"_blank\">Keversoft</a>",
+        "content:encoded": "Ok next project. Got this thing thing. An usb-cord on one end a round plug on the other end, and a red transparant thing in the middle:\n\n<a href=\"./wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB.jpg\"><img class=\"alignnone size-medium wp-image-1220\" title=\"ACTISENSE-Network-Adapter-Actisense-NGT-1-USB\" src=\"./wp-content/uploads/2012/08/ACTISENSE-Network-Adapter-Actisense-NGT-1-USB-300x222.jpg\" alt=\"\" width=\"300\" height=\"222\" /></a>\n\nPlugged the thing in my computer it started to flash red. But for the rest NOTHING, just some notification in dmesg that something was plugged in in a usb-port.\n\nLong search, short answer: 'do something with ftdi_sio drivers' :\n<pre>sudo modprobe ftdi_sio vendor=0x0403 product=0xd9aa</pre>\nThis device is always connected, so no udev rules. But to be effective at boot time I added a line to /ect/modules:\n<pre>echo ftdi_sio &gt;&gt; /etc/modules</pre>\nand created a file /etc/modprobe.d/actisense.conf:\n<pre>echo options ftdi_sio vendor=0x0403 product=0xd9aa &gt;&gt; /etc/modprobe.d/actisense.conf</pre>\nNow a device /dev/ttyUSB0 is created. When the ntg-1 is plugged in. Owner is root and belonging to group dialout.\n\nSo I had to add myself to this dialout group (don't forget the -a):\n<pre>sudo usermod -aG dialout knilluz</pre>\nTesting can be done with packetlogger downloaded from <a title=\"http://www.keversoft.com/Keversoft/Packetlogger.html\" href=\"http://www.keversoft.com/Keversoft/Packetlogger.html\" target=\"_blank\">Keversoft</a>",
         "excerpt:encoded": "",
         "wp:post_id": 1173,
         "wp:post_date": "2012-08-17 14:55:21",
@@ -10740,7 +10740,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "The pcan drivers for linux (ubuntu) need to be compiled. This is how I did it on Ubuntu for the pandaboard:\n\nfirst install some needed dev-packages:\n<pre>sudo apt-get install linux-source libncurses-dev ncurses-dev kernel-package libpopt.dev</pre>\nin peak dir\n<pre>make clean</pre>\n<pre>make</pre>\nand then\n\ndo the manual installations (sudo make install) from every single lib drive and test dir.\n<pre>sudo make install</pre>\ntest everything with:\n<pre>receivetest -f=/dev/pcan32</pre>\nand another test (from my laptop)\n<pre>knilluz@panda:~$ cat /proc/pcan</pre>\n<pre>*------------- PEAK-System CAN interfaces (www.peak-system.com) -------------\n*-------------------------- Release_20120726_n (7.7.0) ----------------------\n*------------- [mod] [isa] [pci] [dng] [par] [usb] [pcc] [net] --------------\n*--------------------- 1 interfaces @ major 250 found -----------------------\n*n -type- ndev --base-- irq --btr- --read-- --write- --irqs-- -errors- status\n 32 usb can0 ffffffff 002 0x001c 00000000 00000000 0000001d 00000000 0x0000</pre>\nAnd now the thruth. I have not the faintest idea of what this all does. The question was \"We need the peak can drivers\", so I just installed everything, ran tests, got no errors. And that's it for me. Hope the frontendguys are happy now. Oh yeah some picture.\n\n<img class=\"alignnone size-medium wp-image-1216\" title=\"PCAN-USB\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/09/PCAN-USB-300x215.jpg\" alt=\"\" width=\"300\" height=\"215\" />\n\nThat's what the pcan thing looks like. When plugged in in my computer, a device /dev/pcan32 shows up.",
+        "content:encoded": "The pcan drivers for linux (ubuntu) need to be compiled. This is how I did it on Ubuntu for the pandaboard:\n\nfirst install some needed dev-packages:\n<pre>sudo apt-get install linux-source libncurses-dev ncurses-dev kernel-package libpopt.dev</pre>\nin peak dir\n<pre>make clean</pre>\n<pre>make</pre>\nand then\n\ndo the manual installations (sudo make install) from every single lib drive and test dir.\n<pre>sudo make install</pre>\ntest everything with:\n<pre>receivetest -f=/dev/pcan32</pre>\nand another test (from my laptop)\n<pre>knilluz@panda:~$ cat /proc/pcan</pre>\n<pre>*------------- PEAK-System CAN interfaces (www.peak-system.com) -------------\n*-------------------------- Release_20120726_n (7.7.0) ----------------------\n*------------- [mod] [isa] [pci] [dng] [par] [usb] [pcc] [net] --------------\n*--------------------- 1 interfaces @ major 250 found -----------------------\n*n -type- ndev --base-- irq --btr- --read-- --write- --irqs-- -errors- status\n 32 usb can0 ffffffff 002 0x001c 00000000 00000000 0000001d 00000000 0x0000</pre>\nAnd now the thruth. I have not the faintest idea of what this all does. The question was \"We need the peak can drivers\", so I just installed everything, ran tests, got no errors. And that's it for me. Hope the frontendguys are happy now. Oh yeah some picture.\n\n<img class=\"alignnone size-medium wp-image-1216\" title=\"PCAN-USB\" src=\"./wp-content/uploads/2012/09/PCAN-USB-300x215.jpg\" alt=\"\" width=\"300\" height=\"215\" />\n\nThat's what the pcan thing looks like. When plugged in in my computer, a device /dev/pcan32 shows up.",
         "excerpt:encoded": "",
         "wp:post_id": 1197,
         "wp:post_date": "2012-09-16 20:03:49",
@@ -11144,7 +11144,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "After a lot of:\n- ata1.00: device reported invalid CHS sector 0\n- ata1.00: failed command: WRITE FPDMA QUEUED\nAnd many more raid fail messages in dmesg. A raid1 in Degraded state that would not come to live,\nMade me a bit nervous: \"shit, broken hard drives\" ....\n\ngoogling about this problem, one solution came back on every bug-list or blog:\n\n<strong>--- check the sata cables ---</strong>\n\nSo I openend my nas case, pulled out all sata cables and reconnected them again, took out the 2 hard drives from the hot-swap-bays and put them back again.\n\nI started the system, immediately shutted down every service (apache, netatalk, smb, icecast....).\n\nDid a cat /proc/mdstat, telling me the raid was rebuilding.... It should take about 620 minutes. So went to bed. In first thing I did after waking up this morning was checking the dmesg.\nThe last lines where very joyable:\n<pre>knilluz@nas1:~$ dmesg | tail -n5\n[37529.928085] md: md0: recovery done.\n[37530.134508] RAID1 conf printout:\n[37530.134517] --- wd:2 rd:2\n[37530.134526] disk 0, wo:0, o:1, dev:sdb1\n[37530.134532] disk 1, wo:0, o:1, dev:sdc1</pre>\n(that took about 625 minutes)\n<pre>knilluz@nas1:~$ cat /proc/mdstat\nPersonalities : [linear] [multipath] [raid0] [raid1] [raid6] [raid5] [raid4] [raid10]\nmd0 : active raid1 sdc1[1] sdb1[0]\n1953513408 blocks [2/2] [UU]\nnused devices:</pre>\nOne line from all messages I will keep in mind:\n\"I never believed in anything other than the cheapest SATA cables, but for me the problems went away after using a thicker more expensive SATA cable with firm braced connectors.\"\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/10/crashed_raid1_syslog.txt\">syslog output</a>",
+        "content:encoded": "After a lot of:\n- ata1.00: device reported invalid CHS sector 0\n- ata1.00: failed command: WRITE FPDMA QUEUED\nAnd many more raid fail messages in dmesg. A raid1 in Degraded state that would not come to live,\nMade me a bit nervous: \"shit, broken hard drives\" ....\n\ngoogling about this problem, one solution came back on every bug-list or blog:\n\n<strong>--- check the sata cables ---</strong>\n\nSo I openend my nas case, pulled out all sata cables and reconnected them again, took out the 2 hard drives from the hot-swap-bays and put them back again.\n\nI started the system, immediately shutted down every service (apache, netatalk, smb, icecast....).\n\nDid a cat /proc/mdstat, telling me the raid was rebuilding.... It should take about 620 minutes. So went to bed. In first thing I did after waking up this morning was checking the dmesg.\nThe last lines where very joyable:\n<pre>knilluz@nas1:~$ dmesg | tail -n5\n[37529.928085] md: md0: recovery done.\n[37530.134508] RAID1 conf printout:\n[37530.134517] --- wd:2 rd:2\n[37530.134526] disk 0, wo:0, o:1, dev:sdb1\n[37530.134532] disk 1, wo:0, o:1, dev:sdc1</pre>\n(that took about 625 minutes)\n<pre>knilluz@nas1:~$ cat /proc/mdstat\nPersonalities : [linear] [multipath] [raid0] [raid1] [raid6] [raid5] [raid4] [raid10]\nmd0 : active raid1 sdc1[1] sdb1[0]\n1953513408 blocks [2/2] [UU]\nnused devices:</pre>\nOne line from all messages I will keep in mind:\n\"I never believed in anything other than the cheapest SATA cables, but for me the problems went away after using a thicker more expensive SATA cable with firm braced connectors.\"\n\n<a href=\"./wp-content/uploads/2012/10/crashed_raid1_syslog.txt\">syslog output</a>",
         "excerpt:encoded": "",
         "wp:post_id": 1370,
         "wp:post_date": "2012-10-26 08:28:56",
@@ -11314,7 +11314,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2012/12/template-html.zip\">template-html</a>\n\n<strong>linux routering (hostapd dnsmasq dhcpd etc etc etc):</strong>\n<a title=\"http://simplehacksnreviews.wordpress.com/tag/hostapd/\" href=\"http://simplehacksnreviews.wordpress.com/tag/hostapd/\" target=\"_blank\">http://simplehacksnreviews.wordpress.com/tag/hostapd/</a>\n\n<a title=\"http://users.utu.fi/sjsepp/hostapd/hostap.html\" href=\"http://users.utu.fi/sjsepp/hostapd/hostap.html\" target=\"_blank\">http://users.utu.fi/sjsepp/hostapd/hostap.html</a>\n\n<a title=\"http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/\" href=\"http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/\" target=\"_blank\">http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/</a>\n\n<a title=\"http://en.wikipedia.org/wiki/Dnsmasq\" href=\"http://en.wikipedia.org/wiki/Dnsmasq\" target=\"_blank\">http://en.wikipedia.org/wiki/Dnsmasq</a>\n\n<a title=\"http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/\" href=\"http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/\" target=\"_blank\">http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/</a>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120</a>\n\n<a title=\"http://elinux.org/RPI-Wireless-Hotspot\" href=\"http://elinux.org/RPI-Wireless-Hotspot\" target=\"_blank\">http://elinux.org/RPI-Wireless-Hotspot</a>\n\n<a title=\"http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html\" href=\"http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html\" target=\"_blank\">http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html</a>\n\n&nbsp;\n\n<strong>dyndns:</strong>\n\n<a title=\"http://dktucson.dyndns.info:86\" href=\"http://dktucson.dyndns.info:86\" target=\"_blank\">http://dktucson.dyndns.info:86</a>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829</a>\n\n&nbsp;\n\n<strong>remove all X:</strong>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962</a>\n\n<strong>install lighttpd with php (no mysql):</strong>\n\n<a title=\"http://www.penguintutor.com/linux/light-webserver\" href=\"http://www.penguintutor.com/linux/light-webserver\">http://www.penguintutor.com/linux/light-webserver</a>\n\n<a title=\"http://www.penguintutor.com/linux/light-webserver\" href=\"http://www.penguintutor.com/linux/light-webserver\"><strong>sysinfo php script:</strong></a>\n\n<a title=\"http://derkev.in/rpisysinfoscript/\" href=\"http://derkev.in/rpisysinfoscript/\" target=\"_blank\">http://derkev.in/rpisysinfoscript/</a>\n\n<strong>ezstream setup:</strong>\n\n<a title=\"http://wiki.radioreference.com/index.php/Ezstream_on_linux\" href=\"http://wiki.radioreference.com/index.php/Ezstream_on_linux\">http://wiki.radioreference.com/index.php/Ezstream_on_linux</a>",
+        "content:encoded": "<a href=\"./wp-content/uploads/2012/12/template-html.zip\">template-html</a>\n\n<strong>linux routering (hostapd dnsmasq dhcpd etc etc etc):</strong>\n<a title=\"http://simplehacksnreviews.wordpress.com/tag/hostapd/\" href=\"http://simplehacksnreviews.wordpress.com/tag/hostapd/\" target=\"_blank\">http://simplehacksnreviews.wordpress.com/tag/hostapd/</a>\n\n<a title=\"http://users.utu.fi/sjsepp/hostapd/hostap.html\" href=\"http://users.utu.fi/sjsepp/hostapd/hostap.html\" target=\"_blank\">http://users.utu.fi/sjsepp/hostapd/hostap.html</a>\n\n<a title=\"http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/\" href=\"http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/\" target=\"_blank\">http://exain.wordpress.com/2011/03/31/making-a-wifi-hotspot-access-point-using-linux-wifi-lan-cardusb-adapter/</a>\n\n<a title=\"http://en.wikipedia.org/wiki/Dnsmasq\" href=\"http://en.wikipedia.org/wiki/Dnsmasq\" target=\"_blank\">http://en.wikipedia.org/wiki/Dnsmasq</a>\n\n<a title=\"http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/\" href=\"http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/\" target=\"_blank\">http://nims11.wordpress.com/2012/04/27/hostapd-the-linux-way-to-create-virtual-wifi-access-point/</a>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?f=36&amp;t=19120</a>\n\n<a title=\"http://elinux.org/RPI-Wireless-Hotspot\" href=\"http://elinux.org/RPI-Wireless-Hotspot\" target=\"_blank\">http://elinux.org/RPI-Wireless-Hotspot</a>\n\n<a title=\"http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html\" href=\"http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html\" target=\"_blank\">http://cross-lfs.org/view/clfs-embedded/arm/bootscripts/network.html</a>\n\n&nbsp;\n\n<strong>dyndns:</strong>\n\n<a title=\"http://dktucson.dyndns.info:86\" href=\"http://dktucson.dyndns.info:86\" target=\"_blank\">http://dktucson.dyndns.info:86</a>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?t=21739&amp;p=207829</a>\n\n&nbsp;\n\n<strong>remove all X:</strong>\n\n<a title=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962\" href=\"http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962\" target=\"_blank\">http://www.raspberrypi.org/phpBB3/viewtopic.php?f=66&amp;t=13962</a>\n\n<strong>install lighttpd with php (no mysql):</strong>\n\n<a title=\"http://www.penguintutor.com/linux/light-webserver\" href=\"http://www.penguintutor.com/linux/light-webserver\">http://www.penguintutor.com/linux/light-webserver</a>\n\n<a title=\"http://www.penguintutor.com/linux/light-webserver\" href=\"http://www.penguintutor.com/linux/light-webserver\"><strong>sysinfo php script:</strong></a>\n\n<a title=\"http://derkev.in/rpisysinfoscript/\" href=\"http://derkev.in/rpisysinfoscript/\" target=\"_blank\">http://derkev.in/rpisysinfoscript/</a>\n\n<strong>ezstream setup:</strong>\n\n<a title=\"http://wiki.radioreference.com/index.php/Ezstream_on_linux\" href=\"http://wiki.radioreference.com/index.php/Ezstream_on_linux\">http://wiki.radioreference.com/index.php/Ezstream_on_linux</a>",
         "excerpt:encoded": "",
         "wp:post_id": 1471,
         "wp:post_date": "2012-12-04 07:47:39",
@@ -11892,7 +11892,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Today I'm gonna setup a raspberry pi to be installed at my parents house. It runs as a headless backupmachine sitting in their meter cupboard, connected to an ADSL router modem switch (whatever).\n\nTe most important part of this setup will be, 1) How to recognize this device from anywhere out of this world and 2)How to connect to this device for maintenance.\n\nThings to do: setup a working ssh server, setup port forwarding on the adsl modem, setup managed dns.\n\nTherefor I installed 2 packages: ddclient and openssh-server.\n\n<strong>openssh-server</strong>\n\nThat's the easiest part of this tutorial. Because I'm installing the default  raspbian (download zip, extract and dd image to sd card), I got the question if ssh server should be enabled.\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg\"><img class=\"alignnone size-full wp-image-1665\" alt=\"wpid-20130504_104357.jpg\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg\" width=\"477\" height=\"265\" /></a>\n\n(also disabled desktop at boot, changed password, locale, timezone, minimized the memory_split and expanded the rootfs and updated/upgraded the packages) after first boot i also installed vim.\n\n<strong>ddclient</strong>\n\nfirst install the package by:\n\n$sudo apt-get install ddclient\n\nit requires some extra perl packages.\n\nDuring installation some questions are asked.\n\nI am using www.dyndns.com service.\n\nMy Login Username and password for the dynamic dns service are asked\n\nThe one milion dolar question, should in my case be answered with YES:\n\n<em>Please choose whether ddclient should try to find the IP address of this machine via the DynDNS web interface. This is recommended for machines that are using Network Address Translation. </em>\n\n<em>Find public IP using checkip.dyndns.com?</em>\n\nAt my dyndns accounts I already had setup some hostnames, so I had only to pick the right one from the list.\n\nNow only portforwarding of some port to rasby's port 22 should be setup in the adsl modem.",
+        "content:encoded": "Today I'm gonna setup a raspberry pi to be installed at my parents house. It runs as a headless backupmachine sitting in their meter cupboard, connected to an ADSL router modem switch (whatever).\n\nTe most important part of this setup will be, 1) How to recognize this device from anywhere out of this world and 2)How to connect to this device for maintenance.\n\nThings to do: setup a working ssh server, setup port forwarding on the adsl modem, setup managed dns.\n\nTherefor I installed 2 packages: ddclient and openssh-server.\n\n<strong>openssh-server</strong>\n\nThat's the easiest part of this tutorial. Because I'm installing the default  raspbian (download zip, extract and dd image to sd card), I got the question if ssh server should be enabled.\n\n<a href=\"./wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg\"><img class=\"alignnone size-full wp-image-1665\" alt=\"wpid-20130504_104357.jpg\" src=\"./wp-content/uploads/2013/05/wpid-20130504_104357-e1367657321913.jpg\" width=\"477\" height=\"265\" /></a>\n\n(also disabled desktop at boot, changed password, locale, timezone, minimized the memory_split and expanded the rootfs and updated/upgraded the packages) after first boot i also installed vim.\n\n<strong>ddclient</strong>\n\nfirst install the package by:\n\n$sudo apt-get install ddclient\n\nit requires some extra perl packages.\n\nDuring installation some questions are asked.\n\nI am using www.dyndns.com service.\n\nMy Login Username and password for the dynamic dns service are asked\n\nThe one milion dolar question, should in my case be answered with YES:\n\n<em>Please choose whether ddclient should try to find the IP address of this machine via the DynDNS web interface. This is recommended for machines that are using Network Address Translation. </em>\n\n<em>Find public IP using checkip.dyndns.com?</em>\n\nAt my dyndns accounts I already had setup some hostnames, so I had only to pick the right one from the list.\n\nNow only portforwarding of some port to rasby's port 22 should be setup in the adsl modem.",
         "excerpt:encoded": "",
         "wp:post_id": 1648,
         "wp:post_date": "2013-05-04 08:59:53",
@@ -11926,7 +11926,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<img class=\"size-thumbnail wp-image-1653 alignleft\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/apc_ups-150x150.jpg\" alt=\"apc_ups\" width=\"150\" height=\"150\" />\n\nOur housekeeper likes to pull plugs for vacuumcleaning (oh sorry yeah I forgot) especially the one which powers our nasses.  Besides these personal accidents, last year one of the harddisks got damaged through a very short power outage (just a fraction of a second). So to protect my nasses from these power interruptions, I bought a fully linux supported ups, a \"APC Power-Saving Back-UPS Pro 900\".\n\nBefore pluging the device insert the batteries as mentioned in the manual. After this I plugged in all the cables, including a usb cable to my nas.\n\n<strong>\nInstallation</strong>\n\nI installed 2 packages: apcupsd and apcups-cgi. The first handles the communication between ups and nas, the latter is for showing statistics in a webinterface.\n<pre>$sudo apt-get install apcupsd apcupsd-cgi</pre>\nA test can now be performed:\n<pre>$sudo apctest</pre>\n&nbsp;\n\n<strong>Configuartion</strong>\n\nNow the device needs to be configured:\n<pre>$sudo vi /etc/apcupsd/apcupsd.conf</pre>\nand edit a few lines:\n\nchange the line:\n<em>UPSCABLE smart</em>\ninto\n<em>UPSCABLE usb</em>\n\nChange the lines:\n<em>UPSTYPE apcsmart</em>\n<em> DEVICE /dev/ttyS0</em>\ninto\n<em>UPSTYPE usb</em>\n<em> #DEVICE /dev/ttyS0</em>\n\n(ie commenting the DEVICE line).\n\nAnd at last change the line:\n<em>NISIP 127.0.0.1</em>\ninto\n<em>NISIP 0.0.0.0</em>\nNow the web interface can be shown from outside the machine (the nas itself is headless).\n\n&lt;ESC&gt;:wq\n\nNow the deamon needs to be started at boot time, edit:\n<pre>$vi /etc/default/apcups</pre>\nchange the line:\n<em>ISCONFIGURED=no</em>\ninto\n<em>ISCONFIGURED=yes</em>\n\n&lt;ESC&gt;:wq\n\nNow the daemon can be started by:\n<pre>$sudo service apcupsd start</pre>\n&nbsp;\n\n<strong>Webinterface</strong>\n\nThis webinterface assumes an installation of apache2. With the cgi module enabled:\n<pre>$sudo a2enmod cgi\n$sudo service apache2 restart</pre>\nThe webinterface can be accessed by entering:\n<a href=\"http://&lt;nas url&gt;/cgi-bin/apcupsd/multimon.cgi\">http://&lt;nas url&gt;/cgi-bin/apcupsd/multimon.cgi</a>\nand selection the nas (only 1 in my case) shows the statistics:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/apc_web.png\"><img class=\"alignnone size-full wp-image-1654\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/05/apc_web.png\" alt=\"apc_web\" width=\"500\" height=\"397\" /></a>",
+        "content:encoded": "<img class=\"size-thumbnail wp-image-1653 alignleft\" src=\"./wp-content/uploads/2013/05/apc_ups-150x150.jpg\" alt=\"apc_ups\" width=\"150\" height=\"150\" />\n\nOur housekeeper likes to pull plugs for vacuumcleaning (oh sorry yeah I forgot) especially the one which powers our nasses.  Besides these personal accidents, last year one of the harddisks got damaged through a very short power outage (just a fraction of a second). So to protect my nasses from these power interruptions, I bought a fully linux supported ups, a \"APC Power-Saving Back-UPS Pro 900\".\n\nBefore pluging the device insert the batteries as mentioned in the manual. After this I plugged in all the cables, including a usb cable to my nas.\n\n<strong>\nInstallation</strong>\n\nI installed 2 packages: apcupsd and apcups-cgi. The first handles the communication between ups and nas, the latter is for showing statistics in a webinterface.\n<pre>$sudo apt-get install apcupsd apcupsd-cgi</pre>\nA test can now be performed:\n<pre>$sudo apctest</pre>\n&nbsp;\n\n<strong>Configuartion</strong>\n\nNow the device needs to be configured:\n<pre>$sudo vi /etc/apcupsd/apcupsd.conf</pre>\nand edit a few lines:\n\nchange the line:\n<em>UPSCABLE smart</em>\ninto\n<em>UPSCABLE usb</em>\n\nChange the lines:\n<em>UPSTYPE apcsmart</em>\n<em> DEVICE /dev/ttyS0</em>\ninto\n<em>UPSTYPE usb</em>\n<em> #DEVICE /dev/ttyS0</em>\n\n(ie commenting the DEVICE line).\n\nAnd at last change the line:\n<em>NISIP 127.0.0.1</em>\ninto\n<em>NISIP 0.0.0.0</em>\nNow the web interface can be shown from outside the machine (the nas itself is headless).\n\n&lt;ESC&gt;:wq\n\nNow the deamon needs to be started at boot time, edit:\n<pre>$vi /etc/default/apcups</pre>\nchange the line:\n<em>ISCONFIGURED=no</em>\ninto\n<em>ISCONFIGURED=yes</em>\n\n&lt;ESC&gt;:wq\n\nNow the daemon can be started by:\n<pre>$sudo service apcupsd start</pre>\n&nbsp;\n\n<strong>Webinterface</strong>\n\nThis webinterface assumes an installation of apache2. With the cgi module enabled:\n<pre>$sudo a2enmod cgi\n$sudo service apache2 restart</pre>\nThe webinterface can be accessed by entering:\n<a href=\"http://&lt;nas url&gt;/cgi-bin/apcupsd/multimon.cgi\">http://&lt;nas url&gt;/cgi-bin/apcupsd/multimon.cgi</a>\nand selection the nas (only 1 in my case) shows the statistics:\n\n<a href=\"./wp-content/uploads/2013/05/apc_web.png\"><img class=\"alignnone size-full wp-image-1654\" src=\"./wp-content/uploads/2013/05/apc_web.png\" alt=\"apc_web\" width=\"500\" height=\"397\" /></a>",
         "excerpt:encoded": "",
         "wp:post_id": 1652,
         "wp:post_date": "2013-05-03 11:40:02",
@@ -12058,7 +12058,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Let's start with the final part: how to compile:\ngcc -c mpddispl.c -o mpddispl.o\ngcc mpddispl.o /usr/lib/libmpdclient.so -o mpddispl\n\nNow the beginning.\n\nI bought a nifty display for my raspberry pi running mpd: a piface with a display:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/12/pifacecadonpi.jpg\"><img class=\"alignnone size-medium wp-image-1707\" alt=\"pifacecadonpi\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2013/12/pifacecadonpi-300x199.jpg\" width=\"300\" height=\"199\" /></a>\n\n&nbsp;\n\nNow what i want is just simple. Show the streamname and current song that is mpd playing.\n\nOh and I want to make it an C excercise. Later on Python, but for now C.\n\nTo make live a bit easier, I want to use at least 2 'standard' libraries.\n\n1. libmpdclient for communcation with mpd\n\n2. libpifacecad for communication with the display (and lateron all the buttons).\n\nlibmpdclient (and the dev version for some header info) can be installed by apt-get install libmpdclient2 libmpdclient-dev\n\nlibpifacecad can be installed by compiling according to this page: <a href=\"http://piface.github.io/libpifacecad/\">http://piface.github.io/libpifacecad/</a>\n\n&nbsp;\n\nFirst things first: query mpd.\nYou can get lots of info from mpd. But what I want to show is some song info currently playing. Like the songtitle or the stream name.",
+        "content:encoded": "Let's start with the final part: how to compile:\ngcc -c mpddispl.c -o mpddispl.o\ngcc mpddispl.o /usr/lib/libmpdclient.so -o mpddispl\n\nNow the beginning.\n\nI bought a nifty display for my raspberry pi running mpd: a piface with a display:\n\n<a href=\"./wp-content/uploads/2013/12/pifacecadonpi.jpg\"><img class=\"alignnone size-medium wp-image-1707\" alt=\"pifacecadonpi\" src=\"./wp-content/uploads/2013/12/pifacecadonpi-300x199.jpg\" width=\"300\" height=\"199\" /></a>\n\n&nbsp;\n\nNow what i want is just simple. Show the streamname and current song that is mpd playing.\n\nOh and I want to make it an C excercise. Later on Python, but for now C.\n\nTo make live a bit easier, I want to use at least 2 'standard' libraries.\n\n1. libmpdclient for communcation with mpd\n\n2. libpifacecad for communication with the display (and lateron all the buttons).\n\nlibmpdclient (and the dev version for some header info) can be installed by apt-get install libmpdclient2 libmpdclient-dev\n\nlibpifacecad can be installed by compiling according to this page: <a href=\"http://piface.github.io/libpifacecad/\">http://piface.github.io/libpifacecad/</a>\n\n&nbsp;\n\nFirst things first: query mpd.\nYou can get lots of info from mpd. But what I want to show is some song info currently playing. Like the songtitle or the stream name.",
         "excerpt:encoded": "",
         "wp:post_id": 1700,
         "wp:post_date": "2013-12-10 15:40:05",
@@ -12626,7 +12626,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "<a title=\"Samsung SL-C1860FW\" href=\"http://www.samsung.com/nl/consumer/print/printers-multifunction/colour-laser-printers-multifunctionals/SL-C1860FW/SEE\" target=\"_blank\">Samsung SL-C1860FW</a>\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/04/330395.jpg\"><img class=\"alignnone size-medium wp-image-1806\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/04/330395-300x277.jpg\" alt=\"330395\" width=\"300\" height=\"277\" /></a>\n<a title=\"Lexmark CX310dn\" href=\"http://www.lexmark.com/US/en/catalog/product.jsp?catId=cat170005&amp;prodId=7944\">Lexmark CX310dn</a>\n\n\n<a title=\"Xerox WorkCentre 6027V_NI\" href=\"http://tweakers.net/pricewatch/436230/xerox-workcentre-6027v_ni.html\">Xerox WorkCentre 6027V_NI</a>",
+        "content:encoded": "<a title=\"Samsung SL-C1860FW\" href=\"http://www.samsung.com/nl/consumer/print/printers-multifunction/colour-laser-printers-multifunctionals/SL-C1860FW/SEE\" target=\"_blank\">Samsung SL-C1860FW</a>\n\n<a href=\"./wp-content/uploads/2015/04/330395.jpg\"><img class=\"alignnone size-medium wp-image-1806\" src=\"./wp-content/uploads/2015/04/330395-300x277.jpg\" alt=\"330395\" width=\"300\" height=\"277\" /></a>\n<a title=\"Lexmark CX310dn\" href=\"http://www.lexmark.com/US/en/catalog/product.jsp?catId=cat170005&amp;prodId=7944\">Lexmark CX310dn</a>\n\n\n<a title=\"Xerox WorkCentre 6027V_NI\" href=\"http://tweakers.net/pricewatch/436230/xerox-workcentre-6027v_ni.html\">Xerox WorkCentre 6027V_NI</a>",
         "excerpt:encoded": "",
         "wp:post_id": 1796,
         "wp:post_date": "2015-04-02 12:04:10",
@@ -13360,7 +13360,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "With my high speed ziggo connection (200 mbit down and 20 mbit up) it's very attractive to not spend dollars in Dropbox. So I created our own cloud.\n\nTool: Owncloud\n\nSetup is very easy. I've installed some server. This server can be as tiny as an raspberry pi, it can be some synology. But I build my own nas (An old itx case, an Asrock Q1900dc-itx mainboard, with 4gib memory, 2x2TB Western Digital hard disks (Raid 1) and a sata laptopdrive for booting the machine with running Ubuntu server 14.04.3 lts).\n\nSoftware needed is: Apache, MySql (MariaDb) and Php (better knows as LAMP). This was already installed during installation of the Ubuntu server. So now I only had to install the Owncloud packages. And even that is just as easy as adding some repository to the apt run an update en do apt-get install owncloud. Actually it's just as boring as installing everything in Ubuntu.\n\nAfter this installation open a webbrowser. type in the name of your server with owncloud as urn. In my case:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-url.png\"><img class=\"alignnone size-medium wp-image-1879\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-url-300x78.png\" alt=\"owncloud url\" width=\"300\" height=\"78\" /></a>\n\nOh I forgot. The hard part is: setup an owncloud mysql database and user.  You can use phpMyAdmin for that or just the mysql prompt:\n\n$CREATE DATABASE owncloud;\n\n$CREATE USER owncloud IDENTIFIED BY '[some very complicated password]';\n\n$GRANT ALL PRIVILEGES ON owncloud.* TO owncloud;\n\nNOW the owncloud setup can start (open the previous mentioned owncloud url in your browser) and do some setup:\n\n<a href=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-setup2.png\"><img class=\"alignnone wp-image-1880 size-full\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2015/10/owncloud-setup2.png\" alt=\"owncloud-setup2\" width=\"437\" height=\"874\" /></a>\n\nOk, the only thing different from default is my data location, that is on the second mounted disk (/volume1). Create a directory owncloud data. And give that data dir www-data read-write privileges (sudo chmod www-data:www-data owncloud -R). The setup is no more than this: create an admin user, set the data folder and enter the mysql credentials.\n\nNow the own cloud has been created.\n\nInstall clients for windows, mac,s linux, android, ithings.\n\nI wish you a happy clouding.",
+        "content:encoded": "With my high speed ziggo connection (200 mbit down and 20 mbit up) it's very attractive to not spend dollars in Dropbox. So I created our own cloud.\n\nTool: Owncloud\n\nSetup is very easy. I've installed some server. This server can be as tiny as an raspberry pi, it can be some synology. But I build my own nas (An old itx case, an Asrock Q1900dc-itx mainboard, with 4gib memory, 2x2TB Western Digital hard disks (Raid 1) and a sata laptopdrive for booting the machine with running Ubuntu server 14.04.3 lts).\n\nSoftware needed is: Apache, MySql (MariaDb) and Php (better knows as LAMP). This was already installed during installation of the Ubuntu server. So now I only had to install the Owncloud packages. And even that is just as easy as adding some repository to the apt run an update en do apt-get install owncloud. Actually it's just as boring as installing everything in Ubuntu.\n\nAfter this installation open a webbrowser. type in the name of your server with owncloud as urn. In my case:\n\n<a href=\"./wp-content/uploads/2015/10/owncloud-url.png\"><img class=\"alignnone size-medium wp-image-1879\" src=\"./wp-content/uploads/2015/10/owncloud-url-300x78.png\" alt=\"owncloud url\" width=\"300\" height=\"78\" /></a>\n\nOh I forgot. The hard part is: setup an owncloud mysql database and user.  You can use phpMyAdmin for that or just the mysql prompt:\n\n$CREATE DATABASE owncloud;\n\n$CREATE USER owncloud IDENTIFIED BY '[some very complicated password]';\n\n$GRANT ALL PRIVILEGES ON owncloud.* TO owncloud;\n\nNOW the owncloud setup can start (open the previous mentioned owncloud url in your browser) and do some setup:\n\n<a href=\"./wp-content/uploads/2015/10/owncloud-setup2.png\"><img class=\"alignnone wp-image-1880 size-full\" src=\"./wp-content/uploads/2015/10/owncloud-setup2.png\" alt=\"owncloud-setup2\" width=\"437\" height=\"874\" /></a>\n\nOk, the only thing different from default is my data location, that is on the second mounted disk (/volume1). Create a directory owncloud data. And give that data dir www-data read-write privileges (sudo chmod www-data:www-data owncloud -R). The setup is no more than this: create an admin user, set the data folder and enter the mysql credentials.\n\nNow the own cloud has been created.\n\nInstall clients for windows, mac,s linux, android, ithings.\n\nI wish you a happy clouding.",
         "excerpt:encoded": "",
         "wp:post_id": 1876,
         "wp:post_date": "2015-10-25 20:23:00",
@@ -13394,7 +13394,7 @@
           "@_isPermaLink": "false"
         },
         "description": "",
-        "content:encoded": "Another video thing.\n\nI've started to digitize some old VHS tapes with family stuff on it.\n\nTook my old VHS machine from the attic, blew of some dust and connected it with my Panasonic dmr-eh68 Hardisk recorder with a svhs cable.\n\nI put the Harddisk recorder in XP mode (highest quality) and started recording tapes in blocks from less than 1 hour to the hard drive. And copied these movies onto a dvd's.\n\nNow for showing some scenes to family (by uploading to youtube), I wanted to edit these files with kdenlive. Therefor I copied the VOB files from the DVD to my Laptop and merged them with cat:\n<pre>$ cat VTS_01_1.VOB VTS_01_2.VOB VTS_01_TOT.VOB</pre>\nThis VOB had some errors in the heading, with a simple ffmpeg command this was quickly resolved. Just copy every thing into an mkv.\n<pre>$ ffmpeg -i VTS_01_TOT.VOB -vcodec copy -acodec copy VTS_01_TOT.mkv</pre>\nWy a mkv container. This is because of the wrong (or better missing) aspect-ratio in the VOB file.\n<pre>$ ffmpeg -i VTS_01_TOT.VOB</pre>\nResults in this output: Stream #0:1[0x1e0]: Video: mpeg2video, yuv420p(tv), 352x240 [SAR 200:219 DAR 880:657], 104857 kb/s, 25 fps, 25 tbr, 90k tbn, 50 tbc\n\nAll that aspect SAR and DAR are completely wrong.\n\n352x240 should be 720x576\n\nSAR should be 720:576\n\nDAR should be 768:576\n\nChanging this values in an mpeg container is quite difficult. But with the tool mkvtoolnix it is quite easy to do. That's why I used an mkv container.\n\nNow how to change this in mkvtoolnix.\n\nStart mkvtoolnix and navigate to the edit headers tab (on the left side).\n\nOpen the mkv file. And Edit these values in the 'Video track 1, V_MPEG2':\n\nVideo pixel width: 720\n\nVideo pixel height: 576\n\n<strong>Video display width: 768</strong>\n\nVideo display height: 576<img class=\"alignnone size-full wp-image-1890\" src=\"http://knilluz.buurnet.nl/wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png\" alt=\"Screenshot from 2016-01-08 21-54-21\" width=\"963\" height=\"684\" />\n\nFrom the menu save the file. Headers are now (for me) correct for editting in Kdenlive.\n\n&nbsp;",
+        "content:encoded": "Another video thing.\n\nI've started to digitize some old VHS tapes with family stuff on it.\n\nTook my old VHS machine from the attic, blew of some dust and connected it with my Panasonic dmr-eh68 Hardisk recorder with a svhs cable.\n\nI put the Harddisk recorder in XP mode (highest quality) and started recording tapes in blocks from less than 1 hour to the hard drive. And copied these movies onto a dvd's.\n\nNow for showing some scenes to family (by uploading to youtube), I wanted to edit these files with kdenlive. Therefor I copied the VOB files from the DVD to my Laptop and merged them with cat:\n<pre>$ cat VTS_01_1.VOB VTS_01_2.VOB VTS_01_TOT.VOB</pre>\nThis VOB had some errors in the heading, with a simple ffmpeg command this was quickly resolved. Just copy every thing into an mkv.\n<pre>$ ffmpeg -i VTS_01_TOT.VOB -vcodec copy -acodec copy VTS_01_TOT.mkv</pre>\nWy a mkv container. This is because of the wrong (or better missing) aspect-ratio in the VOB file.\n<pre>$ ffmpeg -i VTS_01_TOT.VOB</pre>\nResults in this output: Stream #0:1[0x1e0]: Video: mpeg2video, yuv420p(tv), 352x240 [SAR 200:219 DAR 880:657], 104857 kb/s, 25 fps, 25 tbr, 90k tbn, 50 tbc\n\nAll that aspect SAR and DAR are completely wrong.\n\n352x240 should be 720x576\n\nSAR should be 720:576\n\nDAR should be 768:576\n\nChanging this values in an mpeg container is quite difficult. But with the tool mkvtoolnix it is quite easy to do. That's why I used an mkv container.\n\nNow how to change this in mkvtoolnix.\n\nStart mkvtoolnix and navigate to the edit headers tab (on the left side).\n\nOpen the mkv file. And Edit these values in the 'Video track 1, V_MPEG2':\n\nVideo pixel width: 720\n\nVideo pixel height: 576\n\n<strong>Video display width: 768</strong>\n\nVideo display height: 576<img class=\"alignnone size-full wp-image-1890\" src=\"./wp-content/uploads/2016/01/Screenshot-from-2016-01-08-21-54-21.png\" alt=\"Screenshot from 2016-01-08 21-54-21\" width=\"963\" height=\"684\" />\n\nFrom the menu save the file. Headers are now (for me) correct for editting in Kdenlive.\n\n&nbsp;",
         "excerpt:encoded": "",
         "wp:post_id": 1887,
         "wp:post_date": "2016-01-08 21:48:44",
