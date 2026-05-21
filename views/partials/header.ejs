@@ -7,21 +7,23 @@
     <title>Knilluz [/tech]</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,800;1,300;1,800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:ital,wght@0,300;0,800;1,300;1,800&display=swap"
         rel="stylesheet">
-
     <style>
         :root {
             --bg-dark: #404040;
             --text-main: #ffffff;
-            --font-family: 'Open Sans', sans-serif;
+            --font-family-sans: 'Open Sans', sans-serif;
+            --font-family-serif: 'Lora', serif;
             --content-width: 1000px;
             /* De breedte voor de titel/artikel tekst */
         }
 
         body {
             margin: 0;
-            font-family: var(--font-family);
+            font-family: var(--font-family-serif);
+            font-size: 1.1rem;
             background-color: #ffffff;
         }
 
@@ -51,8 +53,20 @@
             border-radius: 4px;
         }
 
+        blockquote {
+            color: #808080;
+            font-style: italic;
+            padding: 10px 20px;
+            margin: 0 0 20px;
+            font-size: 17.5px;
+            border-left: 5px solid #eee;
+            quotes: "" "";
+        }
+
+
         /* --- HEADER --- */
         .site-header {
+            font-family: var(--font-family-sans);
             background-color: var(--bg-dark);
             color: var(--text-main);
             /*padding: 20px 0 80px 0;*/
@@ -174,10 +188,31 @@
         .header-content.is-article .header-subtext {
             font-style: italic;
             opacity: 0.9;
+            font-family: var(--font-family-serif);
         }
 
         .header-content.is-article .divider {
             display: none;
+        }
+
+        footer {
+            max-width: var(--content-width);
+            margin: 2rem auto 0 auto;
+            height: 4em;
+            width: 100%;
+            border-top: 1px solid #ccc;
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        .footer-copyright {
+            float:left;
+            margin-top: 1rem;
+        }
+
+        .footer-site-info {
+            float:right;
+            margin-top: 1rem;
         }
 
         /* Mobile Fix */
